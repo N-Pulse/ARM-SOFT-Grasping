@@ -1,0 +1,2 @@
+﻿# One part path (or part of a path) per line. '#' starts a comment.
+Liner:1    # scanned liner, hangs the mesher; not visible to the camera

@@ -1,0 +1,2407 @@
+[2026-11-29T12:36:07] Fusion 2706.1.17
+[2026-11-29T12:36:07] active document: 'Assembly_hand_old_motors', type adsk::fusion::FusionDocument
+[2026-11-29T12:36:07] active product: DesignProductType
+[2026-11-29T12:36:07] active workspace: Design
+[2026-11-29T12:36:07] open documents: ['Gear 0.5M 20T cooper 2mm', 'Phalange5', 'Phalange4', 'socle', 'Tip_Silicon_part', 'Phalange2', 'Tip_Fixation 1', 'Secondary Axis Holder', 'Tip_Fixation 2', 'Phalange3', 'Tip_PLA_part', 'Moons DCU10025P12-S104&RS10-12&PG10C-0064', '14GPT 203:1', 'Encodeur IEP3-4096', 'Phalange1', '1218X012SXR', 'Gear 0.8M 15T steel 3mm', '°Pièce male vf', 'NewThumbAssembly', 'Ressort', 'Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1', 'Interface finale', 'pin', 'Lame esclave nouvelle', 'Lame commande nouvelle', 'Secondary Axis Holder OLD MOTOR', 'Rotation Axis OLD MOTOR', 'Palm Thumb Alternate Design OLD MOTOR', 'Assemblage', 'control_board', 'Palm Main Bottom OLD MOTOR', 'structure assembly v13', 'Palm Assembly OLD MOTOR', 'bearing', 'Moteur FE', '°Axe hand 2', '°support', 'cachhe', '°Accroche axe hand 2', 'entretoise', 'axe', 'protection', '°Gear motor', '°Coque 2', 'Big gear', 'small gear', 'Big', '°double gear', '°Big gear 2 bearing balls', 'Liner', 'Hexagon Socket Head Cap Screw DIN 912 - M2 x 0.4 x 5 Steel 4.6 Plain', 'Prosthesis Battery Li-Ion 18650 4S1P', 'wrist_protection', '°Coque2o', 'power_board', 'simplified shell', 'Socket 2nd semester', 'bloqueur axe hand', 'Axe mort', 'Axe hand [3d printed]', 'Coque', 'Accroche axe hand', 'small gear motor', 'Big gear Hand', 'Encodeur IEP3-4096', '1218X012SXR', 'double gear', '14GPT 203:1', 'Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1', 'Ressort', 'pin', 'Lame esclave nouvelle', 'Interface finale', 'Lame commande nouvelle', 'Assemblage', 'Configuration 1', 'structure assembly', 'biomimetic forearm', 'Assembly_hand_old_motors', 'assemblage2']
+[2026-11-29T12:36:07] design lookup: activeProduct -> found
+[2026-11-29T12:36:07] root component: 'Assembly_hand_old_motors', top-level parts: 25, allOccurrences: FAILS
+[2026-11-29T12:36:10] folder dialog result: 0, folder: 'C:/npulse_cv/ARM-SOFT-data/raw'
+[2026-11-29T12:36:10] writing to C:/npulse_cv/ARM-SOFT-data/raw\arm_export_20261129_123610
+[2026-11-29T12:36:10] skip_parts.txt entries: []
+[2026-11-29T12:36:10] walked 940 occurrences (167 from linked documents), 0 warnings so far
+[2026-11-29T12:36:10] part 1/940: Palm Assembly OLD MOTOR:1
+[2026-11-29T12:36:10] part 2/940: Palm Assembly OLD MOTOR:1+Palm Main Bottom OLD MOTOR:1
+[2026-11-29T12:36:10] part 3/940: Palm Assembly OLD MOTOR:1+Palm Main Bottom OLD MOTOR:1+Component61:1
+[2026-11-29T12:36:10]     body 'Body2': properties
+[2026-11-29T12:36:10]     body 'Body2': mesh (188 faces)
+[2026-11-29T12:36:10] part 4/940: Palm Assembly OLD MOTOR:1+Palm Main Bottom OLD MOTOR:1+Component62:1
+[2026-11-29T12:36:10]     body 'Body1': properties
+[2026-11-29T12:36:10]     body 'Body1': mesh (111 faces)
+[2026-11-29T12:36:10] part 5/940: Palm Assembly OLD MOTOR:1+Palm Main Bottom OLD MOTOR:1+Component64:1
+[2026-11-29T12:36:10]     body 'Body1': properties
+[2026-11-29T12:36:10]     body 'Body1': mesh (85 faces)
+[2026-11-29T12:36:11] part 6/940: Palm Assembly OLD MOTOR:1+Palm Main Bottom OLD MOTOR:1+Component66:1
+[2026-11-29T12:36:11]     body 'Body1': properties
+[2026-11-29T12:36:11]     body 'Body1': mesh (114 faces)
+[2026-11-29T12:36:11] part 7/940: Palm Assembly OLD MOTOR:1+Palm Thumb Alternate Design OLD MOTOR:1
+[2026-11-29T12:36:11] part 8/940: Palm Assembly OLD MOTOR:1+Palm Thumb Alternate Design OLD MOTOR:1+Component5:1
+[2026-11-29T12:36:11]     body 'Body1': properties
+[2026-11-29T12:36:11]     body 'Body1': mesh (76 faces)
+[2026-11-29T12:36:11] part 9/940: Palm Assembly OLD MOTOR:1+Palm Thumb Alternate Design OLD MOTOR:1+Component6:1
+[2026-11-29T12:36:11]     body 'Body1': properties
+[2026-11-29T12:36:11]     body 'Body1': mesh (49 faces)
+[2026-11-29T12:36:11] part 10/940: Palm Assembly OLD MOTOR:1+Rotation Axis OLD MOTOR:1
+[2026-11-29T12:36:11] part 11/940: Palm Assembly OLD MOTOR:1+Rotation Axis OLD MOTOR:1+Component3:1
+[2026-11-29T12:36:11]     body 'Body1': properties
+[2026-11-29T12:36:11]     body 'Body1': mesh (4 faces)
+[2026-11-29T12:36:11] part 12/940: Palm Assembly OLD MOTOR:1+Rotation Axis OLD MOTOR:1+Component4:1
+[2026-11-29T12:36:11]     body 'Body1': properties
+[2026-11-29T12:36:11]     body 'Body1': mesh (9 faces)
+[2026-11-29T12:36:11] part 13/940: Palm Assembly OLD MOTOR:1+Secondary Axis Holder OLD MOTOR:1
+[2026-11-29T12:36:11] part 14/940: Palm Assembly OLD MOTOR:1+Secondary Axis Holder OLD MOTOR:1+Component1:1
+[2026-11-29T12:36:11]     body 'Body1': properties
+[2026-11-29T12:36:11]     body 'Body1': mesh (22 faces)
+[2026-11-29T12:36:11] part 15/940: Palm Assembly OLD MOTOR:1+Secondary Axis Holder OLD MOTOR:2
+[2026-11-29T12:36:11] part 16/940: Palm Assembly OLD MOTOR:1+Secondary Axis Holder OLD MOTOR:2+Component1:1
+[2026-11-29T12:36:11]     body 'Body1': properties
+[2026-11-29T12:36:11]     body 'Body1': mesh (22 faces)
+[2026-11-29T12:36:11] part 17/940: Palm Assembly OLD MOTOR:1+Secondary Axis Holder OLD MOTOR:3
+[2026-11-29T12:36:11] part 18/940: Palm Assembly OLD MOTOR:1+Secondary Axis Holder OLD MOTOR:3+Component1:1
+[2026-11-29T12:36:11]     body 'Body1': properties
+[2026-11-29T12:36:11]     body 'Body1': mesh (22 faces)
+[2026-11-29T12:36:11] part 19/940: Palm Assembly OLD MOTOR:1+Secondary Axis Holder OLD MOTOR:4
+[2026-11-29T12:36:11] part 20/940: Palm Assembly OLD MOTOR:1+Secondary Axis Holder OLD MOTOR:4+Component1:1
+[2026-11-29T12:36:11]     body 'Body1': properties
+[2026-11-29T12:36:11]     body 'Body1': mesh (22 faces)
+[2026-11-29T12:36:11] part 21/940: Palm Assembly OLD MOTOR:1+control_board:1
+[2026-11-29T12:36:11] part 22/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630691:1
+[2026-11-29T12:36:11] part 23/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630691:1+5037630691wbm000_01:1
+[2026-11-29T12:36:11]     body 'Body1': properties
+[2026-11-29T12:36:11]     body 'Body1': mesh (234 faces)
+[2026-11-29T12:36:11] part 24/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):1
+[2026-11-29T12:36:11] part 25/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):1+R_0402_1005Metric:1
+[2026-11-29T12:36:11]     body 'Body1': properties
+[2026-11-29T12:36:11]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:11] part 26/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):1
+[2026-11-29T12:36:11] part 27/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):1+D_SOD-882:1
+[2026-11-29T12:36:11]     body 'Body1': properties
+[2026-11-29T12:36:11]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:11] part 28/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630491:1
+[2026-11-29T12:36:11] part 29/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630491:1+1:1
+[2026-11-29T12:36:11]     body 'Body1': properties
+[2026-11-29T12:36:11]     body 'Body1': mesh (200 faces)
+[2026-11-29T12:36:11] part 30/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630291:1
+[2026-11-29T12:36:11] part 31/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630291:1+503763-0291:1
+[2026-11-29T12:36:11]     body 'Body1': properties
+[2026-11-29T12:36:11]     body 'Body1': mesh (24 faces)
+[2026-11-29T12:36:11]     body 'Body2': properties
+[2026-11-29T12:36:11]     body 'Body2': mesh (36 faces)
+[2026-11-29T12:36:11]     body 'Body3': properties
+[2026-11-29T12:36:11]     body 'Body3': mesh (24 faces)
+[2026-11-29T12:36:11]     body 'Body4': properties
+[2026-11-29T12:36:11]     body 'Body4': mesh (36 faces)
+[2026-11-29T12:36:11]     body 'Body5': properties
+[2026-11-29T12:36:11]     body 'Body5': mesh (169 faces)
+[2026-11-29T12:36:11] part 32/940: Palm Assembly OLD MOTOR:1+control_board:1+TSX634IQ4T:1
+[2026-11-29T12:36:11] part 33/940: Palm Assembly OLD MOTOR:1+control_board:1+TSX634IQ4T:1+ASSEMBLY:1
+[2026-11-29T12:36:11] part 34/940: Palm Assembly OLD MOTOR:1+control_board:1+TSX634IQ4T:1+ASSEMBLY:1+Body:1
+[2026-11-29T12:36:11]     body 'Body1': properties
+[2026-11-29T12:36:11]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:11] part 35/940: Palm Assembly OLD MOTOR:1+control_board:1+TSX634IQ4T:1+ASSEMBLY:1+PinsArrayLR:1
+[2026-11-29T12:36:11]     body 'Body1': properties
+[2026-11-29T12:36:11]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:11]     body 'Body2': properties
+[2026-11-29T12:36:11]     body 'Body2': mesh (6 faces)
+[2026-11-29T12:36:11]     body 'Body3': properties
+[2026-11-29T12:36:11]     body 'Body3': mesh (6 faces)
+[2026-11-29T12:36:11]     body 'Body4': properties
+[2026-11-29T12:36:11]     body 'Body4': mesh (6 faces)
+[2026-11-29T12:36:11]     body 'Body5': properties
+[2026-11-29T12:36:11]     body 'Body5': mesh (6 faces)
+[2026-11-29T12:36:11]     body 'Body6': properties
+[2026-11-29T12:36:11]     body 'Body6': mesh (6 faces)
+[2026-11-29T12:36:11]     body 'Body7': properties
+[2026-11-29T12:36:11]     body 'Body7': mesh (6 faces)
+[2026-11-29T12:36:11]     body 'Body8': properties
+[2026-11-29T12:36:11]     body 'Body8': mesh (6 faces)
+[2026-11-29T12:36:11] part 36/940: Palm Assembly OLD MOTOR:1+control_board:1+TSX634IQ4T:1+ASSEMBLY:1+PinsArrayTB:1
+[2026-11-29T12:36:11]     body 'Body1': properties
+[2026-11-29T12:36:11]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:11]     body 'Body2': properties
+[2026-11-29T12:36:11]     body 'Body2': mesh (6 faces)
+[2026-11-29T12:36:11]     body 'Body3': properties
+[2026-11-29T12:36:11]     body 'Body3': mesh (6 faces)
+[2026-11-29T12:36:11]     body 'Body4': properties
+[2026-11-29T12:36:11]     body 'Body4': mesh (6 faces)
+[2026-11-29T12:36:11]     body 'Body5': properties
+[2026-11-29T12:36:11]     body 'Body5': mesh (6 faces)
+[2026-11-29T12:36:11]     body 'Body6': properties
+[2026-11-29T12:36:11]     body 'Body6': mesh (6 faces)
+[2026-11-29T12:36:11]     body 'Body7': properties
+[2026-11-29T12:36:11]     body 'Body7': mesh (6 faces)
+[2026-11-29T12:36:11]     body 'Body8': properties
+[2026-11-29T12:36:11]     body 'Body8': mesh (6 faces)
+[2026-11-29T12:36:11] part 37/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):1
+[2026-11-29T12:36:11] part 38/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):1+C_0402_1005Metric:1
+[2026-11-29T12:36:11]     body 'Body1': properties
+[2026-11-29T12:36:11]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:11] part 39/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630391:1
+[2026-11-29T12:36:11] part 40/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630391:1+503763-0391:1
+[2026-11-29T12:36:11]     body 'Body1': properties
+[2026-11-29T12:36:11]     body 'Body1': mesh (24 faces)
+[2026-11-29T12:36:11]     body 'Body2': properties
+[2026-11-29T12:36:11]     body 'Body2': mesh (183 faces)
+[2026-11-29T12:36:11]     body 'Body3': properties
+[2026-11-29T12:36:12]     body 'Body3': mesh (36 faces)
+[2026-11-29T12:36:12]     body 'Body4': properties
+[2026-11-29T12:36:12]     body 'Body4': mesh (36 faces)
+[2026-11-29T12:36:12]     body 'Body5': properties
+[2026-11-29T12:36:12]     body 'Body5': mesh (24 faces)
+[2026-11-29T12:36:12]     body 'Body6': properties
+[2026-11-29T12:36:12]     body 'Body6': mesh (24 faces)
+[2026-11-29T12:36:12] part 41/940: Palm Assembly OLD MOTOR:1+control_board:1+LQFP-128_14x14mm_P0.4mm (1):1
+[2026-11-29T12:36:12] part 42/940: Palm Assembly OLD MOTOR:1+control_board:1+LQFP-128_14x14mm_P0.4mm (1):1+LQFP-128_14x14mm_P0.4mm:1
+[2026-11-29T12:36:12]     body 'Body1': properties
+[2026-11-29T12:36:12]     body 'Body1': mesh (1955 faces)
+[2026-11-29T12:36:12] part 43/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630591:1
+[2026-11-29T12:36:12] part 44/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630591:1+1 (1):1
+[2026-11-29T12:36:12]     body 'Body1': properties
+[2026-11-29T12:36:12]     body 'Body1': mesh (217 faces)
+[2026-11-29T12:36:12] part 45/940: Palm Assembly OLD MOTOR:1+control_board:1+RN4871-V_RM118:1
+[2026-11-29T12:36:12] part 46/940: Palm Assembly OLD MOTOR:1+control_board:1+RN4871-V_RM118:1+RN4871-V-RM118:1
+[2026-11-29T12:36:12]     body 'Body1': properties
+[2026-11-29T12:36:12]     body 'Body1': mesh (10 faces)
+[2026-11-29T12:36:12]     body 'Body2': properties
+[2026-11-29T12:36:12]     body 'Body2': mesh (10 faces)
+[2026-11-29T12:36:12]     body 'Body3': properties
+[2026-11-29T12:36:12]     body 'Body3': mesh (10 faces)
+[2026-11-29T12:36:12]     body 'Body4': properties
+[2026-11-29T12:36:12]     body 'Body4': mesh (10 faces)
+[2026-11-29T12:36:12]     body 'Body5': properties
+[2026-11-29T12:36:12]     body 'Body5': mesh (10 faces)
+[2026-11-29T12:36:12]     body 'Body6': properties
+[2026-11-29T12:36:12]     body 'Body6': mesh (10 faces)
+[2026-11-29T12:36:12]     body 'Body7': properties
+[2026-11-29T12:36:12]     body 'Body7': mesh (10 faces)
+[2026-11-29T12:36:12]     body 'Body8': properties
+[2026-11-29T12:36:12]     body 'Body8': mesh (10 faces)
+[2026-11-29T12:36:12]     body 'Body9': properties
+[2026-11-29T12:36:12]     body 'Body9': mesh (10 faces)
+[2026-11-29T12:36:12]     body 'Body10': properties
+[2026-11-29T12:36:12]     body 'Body10': mesh (38 faces)
+[2026-11-29T12:36:12]     body 'Body11': properties
+[2026-11-29T12:36:12]     body 'Body11': mesh (10 faces)
+[2026-11-29T12:36:12]     body 'Body12': properties
+[2026-11-29T12:36:12]     body 'Body12': mesh (10 faces)
+[2026-11-29T12:36:12]     body 'Body13': properties
+[2026-11-29T12:36:12]     body 'Body13': mesh (10 faces)
+[2026-11-29T12:36:12]     body 'Body14': properties
+[2026-11-29T12:36:12]     body 'Body14': mesh (10 faces)
+[2026-11-29T12:36:13]     body 'Body15': properties
+[2026-11-29T12:36:13]     body 'Body15': mesh (10 faces)
+[2026-11-29T12:36:13]     body 'Body16': properties
+[2026-11-29T12:36:13]     body 'Body16': mesh (10 faces)
+[2026-11-29T12:36:13]     body 'Body17': properties
+[2026-11-29T12:36:13]     body 'Body17': mesh (10 faces)
+[2026-11-29T12:36:13]     body 'Body18': properties
+[2026-11-29T12:36:13]     body 'Body18': mesh (6 faces)
+[2026-11-29T12:36:13]     body 'Body19': properties
+[2026-11-29T12:36:13]     body 'Body19': mesh (6 faces)
+[2026-11-29T12:36:13]     body 'Body20': properties
+[2026-11-29T12:36:13]     body 'Body20': mesh (8 faces)
+[2026-11-29T12:36:13]     body 'Body21': properties
+[2026-11-29T12:36:13]     body 'Body21': mesh (3 faces)
+[2026-11-29T12:36:13]     body 'Body22': properties
+[2026-11-29T12:36:13]     body 'Body22': mesh (104 faces)
+[2026-11-29T12:36:13] part 47/940: Palm Assembly OLD MOTOR:1+control_board:1+PinHeader_2x05_P1.27mm_Vertical_SMD:1
+[2026-11-29T12:36:13] part 48/940: Palm Assembly OLD MOTOR:1+control_board:1+PinHeader_2x05_P1.27mm_Vertical_SMD:1+PinHeader_2x05_P127mm_Vertical_SMD:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (224 faces)
+[2026-11-29T12:36:13] part 49/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):1
+[2026-11-29T12:36:13] part 50/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):1+C_0603_1608Metric:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:13] part 51/940: Palm Assembly OLD MOTOR:1+control_board:1+L_0603_1608Metric (1):1
+[2026-11-29T12:36:13] part 52/940: Palm Assembly OLD MOTOR:1+control_board:1+L_0603_1608Metric (1):1+L_0603_1608Metric:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:13] part 53/940: Palm Assembly OLD MOTOR:1+control_board:1+SOT-23-5 (1):1
+[2026-11-29T12:36:13] part 54/940: Palm Assembly OLD MOTOR:1+control_board:1+SOT-23-5 (1):1+SOT-23-5:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (102 faces)
+[2026-11-29T12:36:13] part 55/940: Palm Assembly OLD MOTOR:1+control_board:1+TSSOP-16-1EP_4.4x5mm_P0.65mm (1):1
+[2026-11-29T12:36:13] part 56/940: Palm Assembly OLD MOTOR:1+control_board:1+TSSOP-16-1EP_4.4x5mm_P0.65mm (1):1+TSSOP-16-1EP_4.4x5mm_P0.65mm:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (260 faces)
+[2026-11-29T12:36:13] part 57/940: Palm Assembly OLD MOTOR:1+control_board:1+2053380002:1
+[2026-11-29T12:36:13] part 58/940: Palm Assembly OLD MOTOR:1+control_board:1+2053380002:1+205338-0002:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (32 faces)
+[2026-11-29T12:36:13]     body 'Body2': properties
+[2026-11-29T12:36:13]     body 'Body2': mesh (32 faces)
+[2026-11-29T12:36:13]     body 'Body3': properties
+[2026-11-29T12:36:13]     body 'Body3': mesh (9 faces)
+[2026-11-29T12:36:13]     body 'Body4': properties
+[2026-11-29T12:36:13]     body 'Body4': mesh (10 faces)
+[2026-11-29T12:36:13]     body 'Body5': properties
+[2026-11-29T12:36:13]     body 'Body5': mesh (10 faces)
+[2026-11-29T12:36:13]     body 'Body6': properties
+[2026-11-29T12:36:13]     body 'Body6': mesh (9 faces)
+[2026-11-29T12:36:13]     body 'Body7': properties
+[2026-11-29T12:36:13]     body 'Body7': mesh (104 faces)
+[2026-11-29T12:36:13] part 59/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0805_2012Metric (1):1
+[2026-11-29T12:36:13] part 60/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0805_2012Metric (1):1+C_0805_2012Metric:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:13] part 61/940: Palm Assembly OLD MOTOR:1+control_board:1+conA877_PCB:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (41 faces)
+[2026-11-29T12:36:13] part 62/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):2
+[2026-11-29T12:36:13] part 63/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):2+R_0402_1005Metric:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:13] part 64/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):2
+[2026-11-29T12:36:13] part 65/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):2+D_SOD-882:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:13] part 66/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):3
+[2026-11-29T12:36:13] part 67/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):3+R_0402_1005Metric:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:13] part 68/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):3
+[2026-11-29T12:36:13] part 69/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):3+D_SOD-882:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:13] part 70/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):4
+[2026-11-29T12:36:13] part 71/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):4+R_0402_1005Metric:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:13] part 72/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):4
+[2026-11-29T12:36:13] part 73/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):4+D_SOD-882:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:13] part 74/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):5
+[2026-11-29T12:36:13] part 75/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):5+D_SOD-882:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:13] part 76/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):6
+[2026-11-29T12:36:13] part 77/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):6+D_SOD-882:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:13] part 78/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630491:2
+[2026-11-29T12:36:13] part 79/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630491:2+1:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (200 faces)
+[2026-11-29T12:36:13] part 80/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630491:3
+[2026-11-29T12:36:13] part 81/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630491:3+1:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (200 faces)
+[2026-11-29T12:36:13] part 82/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):5
+[2026-11-29T12:36:13] part 83/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):5+R_0402_1005Metric:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:13] part 84/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):7
+[2026-11-29T12:36:13] part 85/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):7+D_SOD-882:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:13] part 86/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):8
+[2026-11-29T12:36:13] part 87/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):8+D_SOD-882:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:13] part 88/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):6
+[2026-11-29T12:36:13] part 89/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):6+R_0402_1005Metric:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:13] part 90/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630291:2
+[2026-11-29T12:36:13] part 91/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630291:2+503763-0291:1
+[2026-11-29T12:36:13]     body 'Body1': properties
+[2026-11-29T12:36:13]     body 'Body1': mesh (24 faces)
+[2026-11-29T12:36:14]     body 'Body2': properties
+[2026-11-29T12:36:14]     body 'Body2': mesh (36 faces)
+[2026-11-29T12:36:14]     body 'Body3': properties
+[2026-11-29T12:36:14]     body 'Body3': mesh (24 faces)
+[2026-11-29T12:36:14]     body 'Body4': properties
+[2026-11-29T12:36:14]     body 'Body4': mesh (36 faces)
+[2026-11-29T12:36:14]     body 'Body5': properties
+[2026-11-29T12:36:14]     body 'Body5': mesh (169 faces)
+[2026-11-29T12:36:14] part 92/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):7
+[2026-11-29T12:36:14] part 93/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):7+R_0402_1005Metric:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:14] part 94/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):9
+[2026-11-29T12:36:14] part 95/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):9+D_SOD-882:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:14] part 96/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630491:4
+[2026-11-29T12:36:14] part 97/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630491:4+1:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (200 faces)
+[2026-11-29T12:36:14] part 98/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):8
+[2026-11-29T12:36:14] part 99/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):8+R_0402_1005Metric:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:14] part 100/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):9
+[2026-11-29T12:36:14] part 101/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):9+R_0402_1005Metric:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:14] part 102/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):10
+[2026-11-29T12:36:14] part 103/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):10+R_0402_1005Metric:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:14] part 104/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):10
+[2026-11-29T12:36:14] part 105/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):10+D_SOD-882:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:14] part 106/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):11
+[2026-11-29T12:36:14] part 107/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):11+D_SOD-882:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:14] part 108/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):2
+[2026-11-29T12:36:14] part 109/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):2+C_0402_1005Metric:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:14] part 110/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):12
+[2026-11-29T12:36:14] part 111/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):12+D_SOD-882:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:14] part 112/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):11
+[2026-11-29T12:36:14] part 113/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):11+R_0402_1005Metric:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:14] part 114/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):12
+[2026-11-29T12:36:14] part 115/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):12+R_0402_1005Metric:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:14] part 116/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):13
+[2026-11-29T12:36:14] part 117/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):13+R_0402_1005Metric:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:14] part 118/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):13
+[2026-11-29T12:36:14] part 119/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):13+D_SOD-882:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:14] part 120/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):14
+[2026-11-29T12:36:14] part 121/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):14+R_0402_1005Metric:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:14] part 122/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):14
+[2026-11-29T12:36:14] part 123/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):14+D_SOD-882:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:14] part 124/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):15
+[2026-11-29T12:36:14] part 125/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):15+R_0402_1005Metric:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:14] part 126/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):16
+[2026-11-29T12:36:14] part 127/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):16+R_0402_1005Metric:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:14] part 128/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):15
+[2026-11-29T12:36:14] part 129/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):15+D_SOD-882:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:14] part 130/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):16
+[2026-11-29T12:36:14] part 131/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):16+D_SOD-882:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:14] part 132/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):17
+[2026-11-29T12:36:14] part 133/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):17+D_SOD-882:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:14] part 134/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):18
+[2026-11-29T12:36:14] part 135/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):18+D_SOD-882:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:14] part 136/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):17
+[2026-11-29T12:36:14] part 137/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):17+R_0402_1005Metric:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:14] part 138/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):18
+[2026-11-29T12:36:14] part 139/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):18+R_0402_1005Metric:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:14] part 140/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):19
+[2026-11-29T12:36:14] part 141/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):19+D_SOD-882:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:14] part 142/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):20
+[2026-11-29T12:36:14] part 143/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):20+D_SOD-882:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:14] part 144/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):19
+[2026-11-29T12:36:14] part 145/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):19+R_0402_1005Metric:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:14] part 146/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):21
+[2026-11-29T12:36:14] part 147/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):21+D_SOD-882:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:14] part 148/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630491:5
+[2026-11-29T12:36:14] part 149/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630491:5+1:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (200 faces)
+[2026-11-29T12:36:14] part 150/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):20
+[2026-11-29T12:36:14] part 151/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):20+R_0402_1005Metric:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:14] part 152/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):21
+[2026-11-29T12:36:14] part 153/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):21+R_0402_1005Metric:1
+[2026-11-29T12:36:14]     body 'Body1': properties
+[2026-11-29T12:36:14]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:15] part 154/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):22
+[2026-11-29T12:36:15] part 155/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):22+R_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:15] part 156/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):22
+[2026-11-29T12:36:15] part 157/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):22+D_SOD-882:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:15] part 158/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):23
+[2026-11-29T12:36:15] part 159/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):23+D_SOD-882:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:15] part 160/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):23
+[2026-11-29T12:36:15] part 161/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):23+R_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:15] part 162/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):24
+[2026-11-29T12:36:15] part 163/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):24+R_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:15] part 164/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):25
+[2026-11-29T12:36:15] part 165/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):25+R_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:15] part 166/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):26
+[2026-11-29T12:36:15] part 167/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):26+R_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:15] part 168/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):27
+[2026-11-29T12:36:15] part 169/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):27+R_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:15] part 170/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):28
+[2026-11-29T12:36:15] part 171/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):28+R_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:15] part 172/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):24
+[2026-11-29T12:36:15] part 173/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):24+D_SOD-882:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:15] part 174/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):29
+[2026-11-29T12:36:15] part 175/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):29+R_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:15] part 176/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):30
+[2026-11-29T12:36:15] part 177/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):30+R_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:15] part 178/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):25
+[2026-11-29T12:36:15] part 179/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):25+D_SOD-882:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:15] part 180/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):31
+[2026-11-29T12:36:15] part 181/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):31+R_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:15] part 182/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):32
+[2026-11-29T12:36:15] part 183/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):32+R_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:15] part 184/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):33
+[2026-11-29T12:36:15] part 185/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):33+R_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:15] part 186/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):26
+[2026-11-29T12:36:15] part 187/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):26+D_SOD-882:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:15] part 188/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):3
+[2026-11-29T12:36:15] part 189/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):3+C_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:15] part 190/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):4
+[2026-11-29T12:36:15] part 191/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):4+C_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:15] part 192/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):34
+[2026-11-29T12:36:15] part 193/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):34+R_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:15] part 194/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):27
+[2026-11-29T12:36:15] part 195/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):27+D_SOD-882:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:15] part 196/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):5
+[2026-11-29T12:36:15] part 197/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):5+C_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:15] part 198/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630491:6
+[2026-11-29T12:36:15] part 199/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630491:6+1:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (200 faces)
+[2026-11-29T12:36:15] part 200/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630491:7
+[2026-11-29T12:36:15] part 201/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630491:7+1:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (200 faces)
+[2026-11-29T12:36:15] part 202/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):35
+[2026-11-29T12:36:15] part 203/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):35+R_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:15] part 204/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):36
+[2026-11-29T12:36:15] part 205/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):36+R_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:15] part 206/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):37
+[2026-11-29T12:36:15] part 207/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):37+R_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:15] part 208/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):38
+[2026-11-29T12:36:15] part 209/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):38+R_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:15] part 210/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):6
+[2026-11-29T12:36:15] part 211/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):6+C_0402_1005Metric:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:15] part 212/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630291:3
+[2026-11-29T12:36:15] part 213/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630291:3+503763-0291:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (24 faces)
+[2026-11-29T12:36:15]     body 'Body2': properties
+[2026-11-29T12:36:15]     body 'Body2': mesh (36 faces)
+[2026-11-29T12:36:15]     body 'Body3': properties
+[2026-11-29T12:36:15]     body 'Body3': mesh (24 faces)
+[2026-11-29T12:36:15]     body 'Body4': properties
+[2026-11-29T12:36:15]     body 'Body4': mesh (36 faces)
+[2026-11-29T12:36:15]     body 'Body5': properties
+[2026-11-29T12:36:15]     body 'Body5': mesh (169 faces)
+[2026-11-29T12:36:15] part 214/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):28
+[2026-11-29T12:36:15] part 215/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):28+D_SOD-882:1
+[2026-11-29T12:36:15]     body 'Body1': properties
+[2026-11-29T12:36:15]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:16] part 216/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):39
+[2026-11-29T12:36:16] part 217/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):39+R_0402_1005Metric:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:16] part 218/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):2
+[2026-11-29T12:36:16] part 219/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):2+C_0603_1608Metric:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:16] part 220/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):29
+[2026-11-29T12:36:16] part 221/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):29+D_SOD-882:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:16] part 222/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):40
+[2026-11-29T12:36:16] part 223/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):40+R_0402_1005Metric:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:16] part 224/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):30
+[2026-11-29T12:36:16] part 225/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):30+D_SOD-882:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:16] part 226/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):41
+[2026-11-29T12:36:16] part 227/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):41+R_0402_1005Metric:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:16] part 228/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):7
+[2026-11-29T12:36:16] part 229/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):7+C_0402_1005Metric:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:16] part 230/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):8
+[2026-11-29T12:36:16] part 231/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):8+C_0402_1005Metric:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:16] part 232/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):42
+[2026-11-29T12:36:16] part 233/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):42+R_0402_1005Metric:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:16] part 234/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):43
+[2026-11-29T12:36:16] part 235/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):43+R_0402_1005Metric:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:16] part 236/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):9
+[2026-11-29T12:36:16] part 237/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):9+C_0402_1005Metric:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:16] part 238/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):31
+[2026-11-29T12:36:16] part 239/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):31+D_SOD-882:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:16] part 240/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630291:4
+[2026-11-29T12:36:16] part 241/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630291:4+503763-0291:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (24 faces)
+[2026-11-29T12:36:16]     body 'Body2': properties
+[2026-11-29T12:36:16]     body 'Body2': mesh (36 faces)
+[2026-11-29T12:36:16]     body 'Body3': properties
+[2026-11-29T12:36:16]     body 'Body3': mesh (24 faces)
+[2026-11-29T12:36:16]     body 'Body4': properties
+[2026-11-29T12:36:16]     body 'Body4': mesh (36 faces)
+[2026-11-29T12:36:16]     body 'Body5': properties
+[2026-11-29T12:36:16]     body 'Body5': mesh (169 faces)
+[2026-11-29T12:36:16] part 242/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):10
+[2026-11-29T12:36:16] part 243/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):10+C_0402_1005Metric:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:16] part 244/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):44
+[2026-11-29T12:36:16] part 245/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):44+R_0402_1005Metric:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:16] part 246/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):45
+[2026-11-29T12:36:16] part 247/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):45+R_0402_1005Metric:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:16] part 248/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):46
+[2026-11-29T12:36:16] part 249/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):46+R_0402_1005Metric:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:16] part 250/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):32
+[2026-11-29T12:36:16] part 251/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):32+D_SOD-882:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:16] part 252/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):11
+[2026-11-29T12:36:16] part 253/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):11+C_0402_1005Metric:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:16] part 254/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630491:8
+[2026-11-29T12:36:16] part 255/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630491:8+1:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (200 faces)
+[2026-11-29T12:36:16] part 256/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630491:9
+[2026-11-29T12:36:16] part 257/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630491:9+1:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (200 faces)
+[2026-11-29T12:36:16] part 258/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):33
+[2026-11-29T12:36:16] part 259/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):33+D_SOD-882:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:16] part 260/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):47
+[2026-11-29T12:36:16] part 261/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):47+R_0402_1005Metric:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:16] part 262/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):48
+[2026-11-29T12:36:16] part 263/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):48+R_0402_1005Metric:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:16] part 264/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):34
+[2026-11-29T12:36:16] part 265/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):34+D_SOD-882:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:16] part 266/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):12
+[2026-11-29T12:36:16] part 267/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):12+C_0402_1005Metric:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:16] part 268/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):35
+[2026-11-29T12:36:16] part 269/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):35+D_SOD-882:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:16] part 270/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):36
+[2026-11-29T12:36:16] part 271/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):36+D_SOD-882:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:16] part 272/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):13
+[2026-11-29T12:36:16] part 273/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):13+C_0402_1005Metric:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:16] part 274/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630291:5
+[2026-11-29T12:36:16] part 275/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630291:5+503763-0291:1
+[2026-11-29T12:36:16]     body 'Body1': properties
+[2026-11-29T12:36:16]     body 'Body1': mesh (24 faces)
+[2026-11-29T12:36:16]     body 'Body2': properties
+[2026-11-29T12:36:16]     body 'Body2': mesh (36 faces)
+[2026-11-29T12:36:17]     body 'Body3': properties
+[2026-11-29T12:36:17]     body 'Body3': mesh (24 faces)
+[2026-11-29T12:36:17]     body 'Body4': properties
+[2026-11-29T12:36:17]     body 'Body4': mesh (36 faces)
+[2026-11-29T12:36:17]     body 'Body5': properties
+[2026-11-29T12:36:17]     body 'Body5': mesh (169 faces)
+[2026-11-29T12:36:17] part 276/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):49
+[2026-11-29T12:36:17] part 277/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):49+R_0402_1005Metric:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:17] part 278/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630491:10
+[2026-11-29T12:36:17] part 279/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630491:10+1:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (200 faces)
+[2026-11-29T12:36:17] part 280/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):37
+[2026-11-29T12:36:17] part 281/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):37+D_SOD-882:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:17] part 282/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):14
+[2026-11-29T12:36:17] part 283/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):14+C_0402_1005Metric:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:17] part 284/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):15
+[2026-11-29T12:36:17] part 285/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):15+C_0402_1005Metric:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:17] part 286/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):16
+[2026-11-29T12:36:17] part 287/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):16+C_0402_1005Metric:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:17] part 288/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):38
+[2026-11-29T12:36:17] part 289/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):38+D_SOD-882:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:17] part 290/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):3
+[2026-11-29T12:36:17] part 291/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):3+C_0603_1608Metric:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:17] part 292/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):50
+[2026-11-29T12:36:17] part 293/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):50+R_0402_1005Metric:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:17] part 294/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):51
+[2026-11-29T12:36:17] part 295/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):51+R_0402_1005Metric:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:17] part 296/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):52
+[2026-11-29T12:36:17] part 297/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):52+R_0402_1005Metric:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:17] part 298/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630291:6
+[2026-11-29T12:36:17] part 299/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630291:6+503763-0291:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (24 faces)
+[2026-11-29T12:36:17]     body 'Body2': properties
+[2026-11-29T12:36:17]     body 'Body2': mesh (36 faces)
+[2026-11-29T12:36:17]     body 'Body3': properties
+[2026-11-29T12:36:17]     body 'Body3': mesh (24 faces)
+[2026-11-29T12:36:17]     body 'Body4': properties
+[2026-11-29T12:36:17]     body 'Body4': mesh (36 faces)
+[2026-11-29T12:36:17]     body 'Body5': properties
+[2026-11-29T12:36:17]     body 'Body5': mesh (169 faces)
+[2026-11-29T12:36:17] part 300/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):53
+[2026-11-29T12:36:17] part 301/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):53+R_0402_1005Metric:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:17] part 302/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):54
+[2026-11-29T12:36:17] part 303/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):54+R_0402_1005Metric:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:17] part 304/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630291:7
+[2026-11-29T12:36:17] part 305/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630291:7+503763-0291:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (24 faces)
+[2026-11-29T12:36:17]     body 'Body2': properties
+[2026-11-29T12:36:17]     body 'Body2': mesh (36 faces)
+[2026-11-29T12:36:17]     body 'Body3': properties
+[2026-11-29T12:36:17]     body 'Body3': mesh (24 faces)
+[2026-11-29T12:36:17]     body 'Body4': properties
+[2026-11-29T12:36:17]     body 'Body4': mesh (36 faces)
+[2026-11-29T12:36:17]     body 'Body5': properties
+[2026-11-29T12:36:17]     body 'Body5': mesh (169 faces)
+[2026-11-29T12:36:17] part 306/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):55
+[2026-11-29T12:36:17] part 307/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):55+R_0402_1005Metric:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:17] part 308/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):39
+[2026-11-29T12:36:17] part 309/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):39+D_SOD-882:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:17] part 310/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):4
+[2026-11-29T12:36:17] part 311/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):4+C_0603_1608Metric:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:17] part 312/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):5
+[2026-11-29T12:36:17] part 313/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):5+C_0603_1608Metric:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:17] part 314/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):17
+[2026-11-29T12:36:17] part 315/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):17+C_0402_1005Metric:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:17] part 316/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):18
+[2026-11-29T12:36:17] part 317/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):18+C_0402_1005Metric:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:17] part 318/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):19
+[2026-11-29T12:36:17] part 319/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):19+C_0402_1005Metric:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:17] part 320/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):56
+[2026-11-29T12:36:17] part 321/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):56+R_0402_1005Metric:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:17] part 322/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):20
+[2026-11-29T12:36:17] part 323/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):20+C_0402_1005Metric:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:17] part 324/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630691:2
+[2026-11-29T12:36:17] part 325/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630691:2+5037630691wbm000_01:1
+[2026-11-29T12:36:17]     body 'Body1': properties
+[2026-11-29T12:36:17]     body 'Body1': mesh (234 faces)
+[2026-11-29T12:36:18] part 326/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):40
+[2026-11-29T12:36:18] part 327/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):40+D_SOD-882:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:18] part 328/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):41
+[2026-11-29T12:36:18] part 329/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):41+D_SOD-882:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:18] part 330/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):57
+[2026-11-29T12:36:18] part 331/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):57+R_0402_1005Metric:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:18] part 332/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):6
+[2026-11-29T12:36:18] part 333/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):6+C_0603_1608Metric:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:18] part 334/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0805_2012Metric (1):2
+[2026-11-29T12:36:18] part 335/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0805_2012Metric (1):2+C_0805_2012Metric:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:18] part 336/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):58
+[2026-11-29T12:36:18] part 337/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):58+R_0402_1005Metric:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:18] part 338/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):59
+[2026-11-29T12:36:18] part 339/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):59+R_0402_1005Metric:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:18] part 340/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):60
+[2026-11-29T12:36:18] part 341/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):60+R_0402_1005Metric:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:18] part 342/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):7
+[2026-11-29T12:36:18] part 343/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):7+C_0603_1608Metric:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:18] part 344/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630291:8
+[2026-11-29T12:36:18] part 345/940: Palm Assembly OLD MOTOR:1+control_board:1+5037630291:8+503763-0291:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (24 faces)
+[2026-11-29T12:36:18]     body 'Body2': properties
+[2026-11-29T12:36:18]     body 'Body2': mesh (36 faces)
+[2026-11-29T12:36:18]     body 'Body3': properties
+[2026-11-29T12:36:18]     body 'Body3': mesh (24 faces)
+[2026-11-29T12:36:18]     body 'Body4': properties
+[2026-11-29T12:36:18]     body 'Body4': mesh (36 faces)
+[2026-11-29T12:36:18]     body 'Body5': properties
+[2026-11-29T12:36:18]     body 'Body5': mesh (169 faces)
+[2026-11-29T12:36:18] part 346/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):61
+[2026-11-29T12:36:18] part 347/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):61+R_0402_1005Metric:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:18] part 348/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):42
+[2026-11-29T12:36:18] part 349/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):42+D_SOD-882:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:18] part 350/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):62
+[2026-11-29T12:36:18] part 351/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):62+R_0402_1005Metric:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:18] part 352/940: Palm Assembly OLD MOTOR:1+control_board:1+TSSOP-16-1EP_4.4x5mm_P0.65mm (1):2
+[2026-11-29T12:36:18] part 353/940: Palm Assembly OLD MOTOR:1+control_board:1+TSSOP-16-1EP_4.4x5mm_P0.65mm (1):2+TSSOP-16-1EP_4.4x5mm_P0.65mm:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (260 faces)
+[2026-11-29T12:36:18] part 354/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):21
+[2026-11-29T12:36:18] part 355/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):21+C_0402_1005Metric:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:18] part 356/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):22
+[2026-11-29T12:36:18] part 357/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):22+C_0402_1005Metric:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:18] part 358/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):23
+[2026-11-29T12:36:18] part 359/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):23+C_0402_1005Metric:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:18] part 360/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):24
+[2026-11-29T12:36:18] part 361/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):24+C_0402_1005Metric:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:18] part 362/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):25
+[2026-11-29T12:36:18] part 363/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):25+C_0402_1005Metric:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:18] part 364/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):63
+[2026-11-29T12:36:18] part 365/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):63+R_0402_1005Metric:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:18] part 366/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):26
+[2026-11-29T12:36:18] part 367/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):26+C_0402_1005Metric:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:18] part 368/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):43
+[2026-11-29T12:36:18] part 369/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):43+D_SOD-882:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:18] part 370/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):44
+[2026-11-29T12:36:18] part 371/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):44+D_SOD-882:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:18] part 372/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):64
+[2026-11-29T12:36:18] part 373/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):64+R_0402_1005Metric:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:18] part 374/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):27
+[2026-11-29T12:36:18] part 375/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):27+C_0402_1005Metric:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:18] part 376/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):45
+[2026-11-29T12:36:18] part 377/940: Palm Assembly OLD MOTOR:1+control_board:1+D_SOD-882 (1):45+D_SOD-882:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:18] part 378/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):28
+[2026-11-29T12:36:18] part 379/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):28+C_0402_1005Metric:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:18] part 380/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):8
+[2026-11-29T12:36:18] part 381/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):8+C_0603_1608Metric:1
+[2026-11-29T12:36:18]     body 'Body1': properties
+[2026-11-29T12:36:18]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:19] part 382/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):65
+[2026-11-29T12:36:19] part 383/940: Palm Assembly OLD MOTOR:1+control_board:1+R_0402_1005Metric (1):65+R_0402_1005Metric:1
+[2026-11-29T12:36:19]     body 'Body1': properties
+[2026-11-29T12:36:19]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:19] part 384/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):9
+[2026-11-29T12:36:19] part 385/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):9+C_0603_1608Metric:1
+[2026-11-29T12:36:19]     body 'Body1': properties
+[2026-11-29T12:36:19]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:19] part 386/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):29
+[2026-11-29T12:36:19] part 387/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):29+C_0402_1005Metric:1
+[2026-11-29T12:36:19]     body 'Body1': properties
+[2026-11-29T12:36:19]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:19] part 388/940: Palm Assembly OLD MOTOR:1+control_board:1+TSSOP-16-1EP_4.4x5mm_P0.65mm (1):3
+[2026-11-29T12:36:19] part 389/940: Palm Assembly OLD MOTOR:1+control_board:1+TSSOP-16-1EP_4.4x5mm_P0.65mm (1):3+TSSOP-16-1EP_4.4x5mm_P0.65mm:1
+[2026-11-29T12:36:19]     body 'Body1': properties
+[2026-11-29T12:36:19]     body 'Body1': mesh (260 faces)
+[2026-11-29T12:36:19] part 390/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):30
+[2026-11-29T12:36:19] part 391/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0402_1005Metric (1):30+C_0402_1005Metric:1
+[2026-11-29T12:36:19]     body 'Body1': properties
+[2026-11-29T12:36:19]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:19] part 392/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):10
+[2026-11-29T12:36:19] part 393/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):10+C_0603_1608Metric:1
+[2026-11-29T12:36:19]     body 'Body1': properties
+[2026-11-29T12:36:19]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:19] part 394/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):11
+[2026-11-29T12:36:19] part 395/940: Palm Assembly OLD MOTOR:1+control_board:1+C_0603_1608Metric (1):11+C_0603_1608Metric:1
+[2026-11-29T12:36:19]     body 'Body1': properties
+[2026-11-29T12:36:19]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:19] part 396/940: Gear 0.5M 20T cooper 2mm:3
+[2026-11-29T12:36:19]     body 'Body1': properties
+[2026-11-29T12:36:19]     body 'Body1': mesh (106 faces)
+[2026-11-29T12:36:19] part 397/940: Gear 0.5M 20T cooper 2mm:4
+[2026-11-29T12:36:19]     body 'Body1': properties
+[2026-11-29T12:36:19]     body 'Body1': mesh (106 faces)
+[2026-11-29T12:36:19] part 398/940: Gear 0.5M 20T cooper 2mm:6
+[2026-11-29T12:36:19]     body 'Body1': properties
+[2026-11-29T12:36:19]     body 'Body1': mesh (106 faces)
+[2026-11-29T12:36:19] part 399/940: Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:1
+[2026-11-29T12:36:19] part 400/940: Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:1+14GPT 203:1:1
+[2026-11-29T12:36:19]     body 'Body1': properties
+[2026-11-29T12:36:19]     body 'Body1': mesh (30 faces)
+[2026-11-29T12:36:19] part 401/940: Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:1+Encodeur IEP3-4096:1
+[2026-11-29T12:36:19]     body 'Body1': properties
+[2026-11-29T12:36:19]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:19] part 402/940: Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:1+1218X012SXR:1
+[2026-11-29T12:36:19]     body 'Body1': properties
+[2026-11-29T12:36:19]     body 'Body1': mesh (72 faces)
+[2026-11-29T12:36:19] part 403/940: Moons DCU10025P12-S104&RS10-12&PG10C-0064:1
+[2026-11-29T12:36:19]     body 'Body1': properties
+[2026-11-29T12:36:19]     body 'Body1': mesh (59 faces)
+[2026-11-29T12:36:19]     body 'Body3': properties
+[2026-11-29T12:36:19]     body 'Body3': mesh (261 faces)
+[2026-11-29T12:36:19] part 404/940: Moons DCU10025P12-S104&RS10-12&PG10C-0064:2
+[2026-11-29T12:36:19]     body 'Body1': properties
+[2026-11-29T12:36:19]     body 'Body1': mesh (59 faces)
+[2026-11-29T12:36:19]     body 'Body3': properties
+[2026-11-29T12:36:19]     body 'Body3': mesh (261 faces)
+[2026-11-29T12:36:19] part 405/940: Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:2
+[2026-11-29T12:36:19] part 406/940: Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:2+14GPT 203:1:1
+[2026-11-29T12:36:19]     body 'Body1': properties
+[2026-11-29T12:36:19]     body 'Body1': mesh (30 faces)
+[2026-11-29T12:36:19] part 407/940: Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:2+Encodeur IEP3-4096:1
+[2026-11-29T12:36:19]     body 'Body1': properties
+[2026-11-29T12:36:19]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:20] part 408/940: Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:2+1218X012SXR:1
+[2026-11-29T12:36:20]     body 'Body1': properties
+[2026-11-29T12:36:20]     body 'Body1': mesh (72 faces)
+[2026-11-29T12:36:20] part 409/940: Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:3
+[2026-11-29T12:36:20] part 410/940: Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:3+14GPT 203:1:1
+[2026-11-29T12:36:20]     body 'Body1': properties
+[2026-11-29T12:36:20]     body 'Body1': mesh (30 faces)
+[2026-11-29T12:36:20] part 411/940: Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:3+Encodeur IEP3-4096:1
+[2026-11-29T12:36:20]     body 'Body1': properties
+[2026-11-29T12:36:20]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:20] part 412/940: Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:3+1218X012SXR:1
+[2026-11-29T12:36:20]     body 'Body1': properties
+[2026-11-29T12:36:20]     body 'Body1': mesh (72 faces)
+[2026-11-29T12:36:20] part 413/940: Moons DCU10025P12-S104&RS10-12&PG10C-0064:3
+[2026-11-29T12:36:20]     body 'Body1': properties
+[2026-11-29T12:36:20]     body 'Body1': mesh (59 faces)
+[2026-11-29T12:36:20]     body 'Body3': properties
+[2026-11-29T12:36:20]     body 'Body3': mesh (261 faces)
+[2026-11-29T12:36:20] part 414/940: Gear 0.8M 15T steel 3mm:4
+[2026-11-29T12:36:20]     body 'Body1': properties
+[2026-11-29T12:36:20]     body 'Body1': mesh (155 faces)
+[2026-11-29T12:36:20] part 415/940: Gear 0.8M 15T steel 3mm:5
+[2026-11-29T12:36:20]     body 'Body1': properties
+[2026-11-29T12:36:20]     body 'Body1': mesh (155 faces)
+[2026-11-29T12:36:20] part 416/940: Gear 0.8M 15T steel 3mm:6
+[2026-11-29T12:36:20]     body 'Body1': properties
+[2026-11-29T12:36:20]     body 'Body1': mesh (155 faces)
+[2026-11-29T12:36:20] part 417/940: animation:1
+[2026-11-29T12:36:20] part 418/940: animation:1+Phalange1:2
+[2026-11-29T12:36:20]     body 'Body1': properties
+[2026-11-29T12:36:20]     body 'Body1': mesh (38 faces)
+[2026-11-29T12:36:20] part 419/940: animation:1+socle:2
+[2026-11-29T12:36:20]     body 'Body1': properties
+[2026-11-29T12:36:20]     body 'Body1': mesh (18 faces)
+[2026-11-29T12:36:20] part 420/940: animation:1+Phalange2:2
+[2026-11-29T12:36:20]     body 'Body1': properties
+[2026-11-29T12:36:20]     body 'Body1': mesh (176 faces)
+[2026-11-29T12:36:20] part 421/940: animation:1+Phalange3:2
+[2026-11-29T12:36:20]     body 'Body1': properties
+[2026-11-29T12:36:20]     body 'Body1': mesh (30 faces)
+[2026-11-29T12:36:20]     body 'Body4': properties
+[2026-11-29T12:36:20]     body 'Body4': mesh (26 faces)
+[2026-11-29T12:36:20] part 422/940: animation:1+Phalange4:2
+[2026-11-29T12:36:20]     body 'Body1': properties
+[2026-11-29T12:36:20]     body 'Body1': mesh (30 faces)
+[2026-11-29T12:36:20]     body 'Body4': properties
+[2026-11-29T12:36:20]     body 'Body4': mesh (26 faces)
+[2026-11-29T12:36:20] part 423/940: animation:1+Phalange5:2
+[2026-11-29T12:36:20] part 424/940: animation:1+Phalange5:2+PhalangeConstruction - Part 5 v5:1
+[2026-11-29T12:36:20]     body 'Body1': properties
+[2026-11-29T12:36:20]     body 'Body1': mesh (41 faces)
+[2026-11-29T12:36:20] part 425/940: animation:1+Tip_PLA_part:2
+[2026-11-29T12:36:20]     body 'PLA_part': properties
+[2026-11-29T12:36:20]     body 'PLA_part': mesh (110 faces)
+[2026-11-29T12:36:20] part 426/940: animation:1+Tip_Silicon_part:2
+[2026-11-29T12:36:20]     body 'Silicon_part': properties
+[2026-11-29T12:36:20]     body 'Silicon_part': mesh (79 faces)
+[2026-11-29T12:36:20] part 427/940: animation:1+Tip_Fixation 1:2
+[2026-11-29T12:36:20]     body 'Fixation 1': properties
+[2026-11-29T12:36:21]     body 'Fixation 1': mesh (10 faces)
+[2026-11-29T12:36:21] part 428/940: animation:1+Tip_Fixation 2:2
+[2026-11-29T12:36:21]     body 'Fixation 2': properties
+[2026-11-29T12:36:21]     body 'Fixation 2': mesh (10 faces)
+[2026-11-29T12:36:21] part 429/940: animation:1+Gear 0.5M 20T cooper 2mm:1
+[2026-11-29T12:36:21]     body 'Body1': properties
+[2026-11-29T12:36:21]     body 'Body1': mesh (106 faces)
+[2026-11-29T12:36:21] part 430/940: animation (1):1
+[2026-11-29T12:36:21] part 431/940: animation (1):1+Phalange1:4
+[2026-11-29T12:36:21]     body 'Body1': properties
+[2026-11-29T12:36:21]     body 'Body1': mesh (38 faces)
+[2026-11-29T12:36:21] part 432/940: animation (1):1+socle:4
+[2026-11-29T12:36:21]     body 'Body1': properties
+[2026-11-29T12:36:21]     body 'Body1': mesh (18 faces)
+[2026-11-29T12:36:21] part 433/940: animation (1):1+Phalange2:4
+[2026-11-29T12:36:21]     body 'Body1': properties
+[2026-11-29T12:36:21]     body 'Body1': mesh (176 faces)
+[2026-11-29T12:36:21] part 434/940: animation (1):1+Phalange3:4
+[2026-11-29T12:36:21]     body 'Body1': properties
+[2026-11-29T12:36:21]     body 'Body1': mesh (30 faces)
+[2026-11-29T12:36:21]     body 'Body4': properties
+[2026-11-29T12:36:21]     body 'Body4': mesh (26 faces)
+[2026-11-29T12:36:21] part 435/940: animation (1):1+Phalange4:4
+[2026-11-29T12:36:21]     body 'Body1': properties
+[2026-11-29T12:36:21]     body 'Body1': mesh (30 faces)
+[2026-11-29T12:36:21]     body 'Body4': properties
+[2026-11-29T12:36:21]     body 'Body4': mesh (26 faces)
+[2026-11-29T12:36:21] part 436/940: animation (1):1+Phalange5:4
+[2026-11-29T12:36:21] part 437/940: animation (1):1+Phalange5:4+PhalangeConstruction - Part 5 v5:1
+[2026-11-29T12:36:21]     body 'Body1': properties
+[2026-11-29T12:36:21]     body 'Body1': mesh (41 faces)
+[2026-11-29T12:36:21] part 438/940: animation (1):1+Tip_PLA_part:4
+[2026-11-29T12:36:21]     body 'PLA_part': properties
+[2026-11-29T12:36:21]     body 'PLA_part': mesh (110 faces)
+[2026-11-29T12:36:21] part 439/940: animation (1):1+Tip_Silicon_part:4
+[2026-11-29T12:36:21]     body 'Silicon_part': properties
+[2026-11-29T12:36:21]     body 'Silicon_part': mesh (79 faces)
+[2026-11-29T12:36:21] part 440/940: animation (1):1+Tip_Fixation 1:4
+[2026-11-29T12:36:21]     body 'Fixation 1': properties
+[2026-11-29T12:36:21]     body 'Fixation 1': mesh (10 faces)
+[2026-11-29T12:36:21] part 441/940: animation (1):1+Tip_Fixation 2:4
+[2026-11-29T12:36:21]     body 'Fixation 2': properties
+[2026-11-29T12:36:21]     body 'Fixation 2': mesh (10 faces)
+[2026-11-29T12:36:21] part 442/940: animation (1):1+Gear 0.8M 15T steel 3mm:1
+[2026-11-29T12:36:21]     body 'Body1': properties
+[2026-11-29T12:36:21]     body 'Body1': mesh (155 faces)
+[2026-11-29T12:36:21] part 443/940: animation (2):1
+[2026-11-29T12:36:21] part 444/940: animation (2):1+Phalange1:5
+[2026-11-29T12:36:21]     body 'Body1': properties
+[2026-11-29T12:36:21]     body 'Body1': mesh (38 faces)
+[2026-11-29T12:36:21] part 445/940: animation (2):1+socle:5
+[2026-11-29T12:36:21]     body 'Body1': properties
+[2026-11-29T12:36:21]     body 'Body1': mesh (18 faces)
+[2026-11-29T12:36:21] part 446/940: animation (2):1+Phalange2:5
+[2026-11-29T12:36:21]     body 'Body1': properties
+[2026-11-29T12:36:21]     body 'Body1': mesh (176 faces)
+[2026-11-29T12:36:21] part 447/940: animation (2):1+Phalange3:5
+[2026-11-29T12:36:21]     body 'Body1': properties
+[2026-11-29T12:36:21]     body 'Body1': mesh (30 faces)
+[2026-11-29T12:36:21]     body 'Body4': properties
+[2026-11-29T12:36:21]     body 'Body4': mesh (26 faces)
+[2026-11-29T12:36:21] part 448/940: animation (2):1+Phalange4:5
+[2026-11-29T12:36:21]     body 'Body1': properties
+[2026-11-29T12:36:21]     body 'Body1': mesh (30 faces)
+[2026-11-29T12:36:21]     body 'Body4': properties
+[2026-11-29T12:36:21]     body 'Body4': mesh (26 faces)
+[2026-11-29T12:36:21] part 449/940: animation (2):1+Phalange5:5
+[2026-11-29T12:36:21] part 450/940: animation (2):1+Phalange5:5+PhalangeConstruction - Part 5 v5:1
+[2026-11-29T12:36:21]     body 'Body1': properties
+[2026-11-29T12:36:21]     body 'Body1': mesh (41 faces)
+[2026-11-29T12:36:21] part 451/940: animation (2):1+Tip_PLA_part:5
+[2026-11-29T12:36:21]     body 'PLA_part': properties
+[2026-11-29T12:36:21]     body 'PLA_part': mesh (110 faces)
+[2026-11-29T12:36:21] part 452/940: animation (2):1+Tip_Silicon_part:5
+[2026-11-29T12:36:21]     body 'Silicon_part': properties
+[2026-11-29T12:36:21]     body 'Silicon_part': mesh (79 faces)
+[2026-11-29T12:36:22] part 453/940: animation (2):1+Tip_Fixation 1:5
+[2026-11-29T12:36:22]     body 'Fixation 1': properties
+[2026-11-29T12:36:22]     body 'Fixation 1': mesh (10 faces)
+[2026-11-29T12:36:22] part 454/940: animation (2):1+Tip_Fixation 2:5
+[2026-11-29T12:36:22]     body 'Fixation 2': properties
+[2026-11-29T12:36:22]     body 'Fixation 2': mesh (10 faces)
+[2026-11-29T12:36:22] part 455/940: animation (2):1+Gear 0.8M 15T steel 3mm:2
+[2026-11-29T12:36:22]     body 'Body1': properties
+[2026-11-29T12:36:22]     body 'Body1': mesh (155 faces)
+[2026-11-29T12:36:22] part 456/940: animation (3):1
+[2026-11-29T12:36:22] part 457/940: animation (3):1+Phalange1:6
+[2026-11-29T12:36:22]     body 'Body1': properties
+[2026-11-29T12:36:22]     body 'Body1': mesh (38 faces)
+[2026-11-29T12:36:22] part 458/940: animation (3):1+socle:6
+[2026-11-29T12:36:22]     body 'Body1': properties
+[2026-11-29T12:36:22]     body 'Body1': mesh (18 faces)
+[2026-11-29T12:36:22] part 459/940: animation (3):1+Phalange2:6
+[2026-11-29T12:36:22]     body 'Body1': properties
+[2026-11-29T12:36:22]     body 'Body1': mesh (176 faces)
+[2026-11-29T12:36:22] part 460/940: animation (3):1+Phalange3:6
+[2026-11-29T12:36:22]     body 'Body1': properties
+[2026-11-29T12:36:22]     body 'Body1': mesh (30 faces)
+[2026-11-29T12:36:22]     body 'Body4': properties
+[2026-11-29T12:36:22]     body 'Body4': mesh (26 faces)
+[2026-11-29T12:36:22] part 461/940: animation (3):1+Phalange4:6
+[2026-11-29T12:36:22]     body 'Body1': properties
+[2026-11-29T12:36:22]     body 'Body1': mesh (30 faces)
+[2026-11-29T12:36:22]     body 'Body4': properties
+[2026-11-29T12:36:22]     body 'Body4': mesh (26 faces)
+[2026-11-29T12:36:22] part 462/940: animation (3):1+Phalange5:6
+[2026-11-29T12:36:22] part 463/940: animation (3):1+Phalange5:6+PhalangeConstruction - Part 5 v5:1
+[2026-11-29T12:36:22]     body 'Body1': properties
+[2026-11-29T12:36:22]     body 'Body1': mesh (41 faces)
+[2026-11-29T12:36:22] part 464/940: animation (3):1+Tip_PLA_part:6
+[2026-11-29T12:36:22]     body 'PLA_part': properties
+[2026-11-29T12:36:22]     body 'PLA_part': mesh (110 faces)
+[2026-11-29T12:36:22] part 465/940: animation (3):1+Tip_Silicon_part:6
+[2026-11-29T12:36:22]     body 'Silicon_part': properties
+[2026-11-29T12:36:22]     body 'Silicon_part': mesh (79 faces)
+[2026-11-29T12:36:22] part 466/940: animation (3):1+Tip_Fixation 1:6
+[2026-11-29T12:36:22]     body 'Fixation 1': properties
+[2026-11-29T12:36:22]     body 'Fixation 1': mesh (10 faces)
+[2026-11-29T12:36:22] part 467/940: animation (3):1+Tip_Fixation 2:6
+[2026-11-29T12:36:22]     body 'Fixation 2': properties
+[2026-11-29T12:36:22]     body 'Fixation 2': mesh (10 faces)
+[2026-11-29T12:36:22] part 468/940: animation (3):1+Gear 0.8M 15T steel 3mm:3
+[2026-11-29T12:36:22]     body 'Body1': properties
+[2026-11-29T12:36:22]     body 'Body1': mesh (155 faces)
+[2026-11-29T12:36:22] part 469/940: NewThumbAssembly:1
+[2026-11-29T12:36:22]     body 'NewTip (1)': properties
+[2026-11-29T12:36:22]     body 'NewTip (1)': mesh (50 faces)
+[2026-11-29T12:36:22]     body 'NewTip (2)': properties
+[2026-11-29T12:36:22]     body 'NewTip (2)': mesh (14 faces)
+[2026-11-29T12:36:22]     body 'NewTip (1) (1)': properties
+[2026-11-29T12:36:22]     body 'NewTip (1) (1)': mesh (14 faces)
+[2026-11-29T12:36:22]     body 'Body5': properties
+[2026-11-29T12:36:22]     body 'Body5': mesh (11 faces)
+[2026-11-29T12:36:22] part 470/940: NewThumbAssembly:1+PhalangeConstruction - Part 2 v5:1
+[2026-11-29T12:36:22]     body 'Body1': properties
+[2026-11-29T12:36:22]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:22]     body 'Body2': properties
+[2026-11-29T12:36:22]     body 'Body2': mesh (70 faces)
+[2026-11-29T12:36:22] part 471/940: NewThumbAssembly:1+PhalangeThumb - Part 2 v14:1
+[2026-11-29T12:36:22]     body 'Body1': properties
+[2026-11-29T12:36:22]     body 'Body1': mesh (94 faces)
+[2026-11-29T12:36:22] part 472/940: NewThumbAssembly:1+SupportThumb Motor v12:1
+[2026-11-29T12:36:22]     body 'Body1': properties
+[2026-11-29T12:36:22]     body 'Body1': mesh (66 faces)
+[2026-11-29T12:36:22] part 473/940: NewThumbAssembly:1+OldThumbTip:1
+[2026-11-29T12:36:22]     body 'Body1': properties
+[2026-11-29T12:36:22]     body 'Body1': mesh (48 faces)
+[2026-11-29T12:36:23] part 474/940: NewThumbAssembly:1+Moons DCU10025P12-S104&RS10-12&PG10C-0064 v3:1
+[2026-11-29T12:36:23]     body 'Body1': properties
+[2026-11-29T12:36:23]     body 'Body1': mesh (59 faces)
+[2026-11-29T12:36:23] part 475/940: Secondary Axis Holder:1
+[2026-11-29T12:36:23] part 476/940: Secondary Axis Holder:1+Component1:1
+[2026-11-29T12:36:23]     body 'Body1': properties
+[2026-11-29T12:36:23]     body 'Body1': mesh (22 faces)
+[2026-11-29T12:36:23] part 477/940: °Pièce male vf:1
+[2026-11-29T12:36:23]     body 'Body1': properties
+[2026-11-29T12:36:23]     body 'Body1': mesh (60 faces)
+[2026-11-29T12:36:23] part 478/940: Assemblage:1
+[2026-11-29T12:36:23] part 479/940: Assemblage:1+Interface finale:1
+[2026-11-29T12:36:23]     body 'Body1': properties
+[2026-11-29T12:36:23]     body 'Body1': mesh (41 faces)
+[2026-11-29T12:36:23] part 480/940: Assemblage:1+Lame commande nouvelle:1
+[2026-11-29T12:36:23]     body 'Body1': properties
+[2026-11-29T12:36:23]     body 'Body1': mesh (24 faces)
+[2026-11-29T12:36:23] part 481/940: Assemblage:1+Lame esclave nouvelle:1
+[2026-11-29T12:36:23]     body 'Body1': properties
+[2026-11-29T12:36:23]     body 'Body1': mesh (18 faces)
+[2026-11-29T12:36:23] part 482/940: Assemblage:1+pin:1
+[2026-11-29T12:36:23]     body 'Body1': properties
+[2026-11-29T12:36:23]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:23] part 483/940: Assemblage:1+pin:2
+[2026-11-29T12:36:23]     body 'Body1': properties
+[2026-11-29T12:36:23]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:23] part 484/940: Assemblage:1+Ressort:1
+[2026-11-29T12:36:23]     body 'Body1': properties
+[2026-11-29T12:36:23]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:23] part 485/940: Assemblage:1+Ressort:2
+[2026-11-29T12:36:23]     body 'Body1': properties
+[2026-11-29T12:36:23]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:23] part 486/940: Liner:1
+[2026-11-29T12:36:23]     body 'Corps de maillage1': properties
+[2026-11-29T12:36:23]     body 'Corps de maillage1': SKIPPED mesh, 122356 faces
+[2026-11-29T12:36:23] part 487/940: structure assembly v13 (1):1
+[2026-11-29T12:36:23] part 488/940: structure assembly v13 (1):1+structure assembly v13:1
+[2026-11-29T12:36:23]     body 'Body1': properties
+[2026-11-29T12:36:23]     body 'Body1': mesh (4 faces)
+[2026-11-29T12:36:23]     body 'Body2': properties
+[2026-11-29T12:36:23]     body 'Body2': mesh (29 faces)
+[2026-11-29T12:36:23] part 489/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1
+[2026-11-29T12:36:23] part 490/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Big gear v2:1
+[2026-11-29T12:36:23]     body 'Body1': properties
+[2026-11-29T12:36:23]     body 'Body1': mesh (244 faces)
+[2026-11-29T12:36:23] part 491/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Big gear v2:1+Big v1:1
+[2026-11-29T12:36:23]     body 'Body1': properties
+[2026-11-29T12:36:23]     body 'Body1': mesh (242 faces)
+[2026-11-29T12:36:23] part 492/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+double gear v12:1
+[2026-11-29T12:36:23]     body 'Body1': properties
+[2026-11-29T12:36:23]     body 'Body1': mesh (373 faces)
+[2026-11-29T12:36:24] part 493/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+double gear v12:1+Big gear v2 (1):1
+[2026-11-29T12:36:24]     body 'Body1': properties
+[2026-11-29T12:36:24]     body 'Body1': mesh (244 faces)
+[2026-11-29T12:36:24] part 494/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+double gear v12:1+Big gear v2 (1):1+Big v1:2
+[2026-11-29T12:36:24]     body 'Body1': properties
+[2026-11-29T12:36:24]     body 'Body1': mesh (242 faces)
+[2026-11-29T12:36:24] part 495/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+double gear v12:1+small gear v6:1
+[2026-11-29T12:36:24] part 496/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+double gear v12:1+small gear v6:1+Composant2:1
+[2026-11-29T12:36:24]     body 'Body1': properties
+[2026-11-29T12:36:24]     body 'Body1': mesh (126 faces)
+[2026-11-29T12:36:24] part 497/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+double gear v12 (1):1
+[2026-11-29T12:36:24]     body 'Body1': properties
+[2026-11-29T12:36:24]     body 'Body1': mesh (373 faces)
+[2026-11-29T12:36:24] part 498/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+double gear v12 (1):1+Big gear v2 (2):1
+[2026-11-29T12:36:24]     body 'Body1': properties
+[2026-11-29T12:36:24]     body 'Body1': mesh (244 faces)
+[2026-11-29T12:36:24] part 499/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+double gear v12 (1):1+Big gear v2 (2):1+Big v1:3
+[2026-11-29T12:36:24]     body 'Body1': properties
+[2026-11-29T12:36:24]     body 'Body1': mesh (242 faces)
+[2026-11-29T12:36:24] part 500/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+double gear v12 (1):1+small gear v6 (1):1
+[2026-11-29T12:36:24] part 501/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+double gear v12 (1):1+small gear v6 (1):1+Composant2:2
+[2026-11-29T12:36:24]     body 'Body1': properties
+[2026-11-29T12:36:24]     body 'Body1': mesh (126 faces)
+[2026-11-29T12:36:24] part 502/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Coque v43:1
+[2026-11-29T12:36:24]     body 'Body1': properties
+[2026-11-29T12:36:24]     body 'Body1': mesh (49 faces)
+[2026-11-29T12:36:24] part 503/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Coque v43:1+SUPPORT:1
+[2026-11-29T12:36:24]     body 'Body1': properties
+[2026-11-29T12:36:24]     body 'Body1': mesh (20 faces)
+[2026-11-29T12:36:25] part 504/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Coque v43:1+SUPPORT:1+attache:1
+[2026-11-29T12:36:25] part 505/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Axe mort v2:1
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (3 faces)
+[2026-11-29T12:36:25] part 506/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Axe hand [3d printed] v14:1
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:25] part 507/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Big gear Hand v14:1
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (258 faces)
+[2026-11-29T12:36:25] part 508/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Accroche axe hand v15:1
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (51 faces)
+[2026-11-29T12:36:25] part 509/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+bloqueur axe hand v2:1
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (4 faces)
+[2026-11-29T12:36:25] part 510/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+small gear motor v2:1
+[2026-11-29T12:36:25] part 511/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+small gear motor v2:1+Composant2 (1):1
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (127 faces)
+[2026-11-29T12:36:25] part 512/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+small gear motor v2 (1):1
+[2026-11-29T12:36:25] part 513/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+small gear motor v2 (1):1+Composant2 (1):2
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (127 faces)
+[2026-11-29T12:36:25] part 514/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Assemblage v6:1
+[2026-11-29T12:36:25] part 515/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Assemblage v6:1+Interface finale v4:1
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (41 faces)
+[2026-11-29T12:36:25] part 516/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Assemblage v6:1+Lame commande nouvelle v16:1
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (24 faces)
+[2026-11-29T12:36:25] part 517/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Assemblage v6:1+Lame esclave nouvelle v5:1
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (18 faces)
+[2026-11-29T12:36:25] part 518/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Assemblage v6:1+pin v5:1
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:25] part 519/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Assemblage v6:1+Ressort v3:1
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:25] part 520/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Assemblage v6:1+pin v5:2
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:25] part 521/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Assemblage v6:1+Ressort v3:2
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:25] part 522/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1 v7:1
+[2026-11-29T12:36:25] part 523/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1 v7:1+14GPT 203:1 v3:1
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:25] part 524/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1 v7:1+Encodeur IEP3-4096 v4:1
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:25] part 525/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1 v7:1+1218X012SXR v3:1
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (72 faces)
+[2026-11-29T12:36:25] part 526/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1 v7 (1):1
+[2026-11-29T12:36:25] part 527/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1 v7 (1):1+14GPT 203:1 v3:2
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:25] part 528/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1 v7 (1):1+Encodeur IEP3-4096 v4:2
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:25] part 529/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1 v7 (1):1+1218X012SXR v3:2
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (72 faces)
+[2026-11-29T12:36:25] part 530/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Coque v43:2
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (49 faces)
+[2026-11-29T12:36:25] part 531/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Coque v43:2+SUPPORT:1
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (20 faces)
+[2026-11-29T12:36:25] part 532/940: structure assembly v13 (1):1+structure assembly v13:1+Configuration 1 v33:1+Coque v43:2+SUPPORT:1+attache:1
+[2026-11-29T12:36:25] part 533/940: structure assembly v13 (1):1+structure assembly v13:1+Socket 2nd semester v15:1
+[2026-11-29T12:36:25]     body 'Body1': properties
+[2026-11-29T12:36:25]     body 'Body1': mesh (49 faces)
+[2026-11-29T12:36:26] part 534/940: structure assembly v13 (1):1+structure assembly v13:1+outter shell v2:1
+[2026-11-29T12:36:26]     body 'Body1': properties
+[2026-11-29T12:36:26]     body 'Body1': mesh (21 faces)
+[2026-11-29T12:36:26] part 535/940: biomimetic forearm:1
+[2026-11-29T12:36:26]     body 'Body14': properties
+[2026-11-29T12:36:26]     body 'Body14': mesh (0 faces)
+[2026-11-29T12:36:26]     body 'Body51': properties
+[2026-11-29T12:36:26]     body 'Body51': mesh (0 faces)
+[2026-11-29T12:36:26]     body 'Body52': properties
+[2026-11-29T12:36:26]     body 'Body52': mesh (0 faces)
+[2026-11-29T12:36:26]     body 'Body53': properties
+[2026-11-29T12:36:26]     body 'Body53': mesh (0 faces)
+[2026-11-29T12:36:26]     body 'Body54': properties
+[2026-11-29T12:36:26]     body 'Body54': mesh (0 faces)
+[2026-11-29T12:36:26]     body 'Body55': properties
+[2026-11-29T12:36:26]     body 'Body55': mesh (0 faces)
+[2026-11-29T12:36:26]     body 'Body112': properties
+[2026-11-29T12:36:26]     body 'Body112': mesh (34 faces)
+[2026-11-29T12:36:26]     body 'top': properties
+[2026-11-29T12:36:26]     body 'top': mesh (56 faces)
+[2026-11-29T12:36:26]     body 'Body114': properties
+[2026-11-29T12:36:26]     body 'Body114': mesh (6 faces)
+[2026-11-29T12:36:26]     body 'Body117': properties
+[2026-11-29T12:36:26]     body 'Body117': mesh (6 faces)
+[2026-11-29T12:36:26]     body 'Body118': properties
+[2026-11-29T12:36:26]     body 'Body118': mesh (6 faces)
+[2026-11-29T12:36:26]     body 'Body119': properties
+[2026-11-29T12:36:26]     body 'Body119': mesh (6 faces)
+[2026-11-29T12:36:26]     body 'Body120': properties
+[2026-11-29T12:36:26]     body 'Body120': mesh (8 faces)
+[2026-11-29T12:36:26]     body 'battery_casing': properties
+[2026-11-29T12:36:26]     body 'battery_casing': mesh (56 faces)
+[2026-11-29T12:36:26]     body 'wrist_limit': properties
+[2026-11-29T12:36:26]     body 'wrist_limit': mesh (1 faces)
+[2026-11-29T12:36:26]     body 'Body130': properties
+[2026-11-29T12:36:26]     body 'Body130': mesh (18 faces)
+[2026-11-29T12:36:26]     body 'Body131': properties
+[2026-11-29T12:36:26]     body 'Body131': mesh (18 faces)
+[2026-11-29T12:36:26]     body 'Body136': properties
+[2026-11-29T12:36:26]     body 'Body136': mesh (18 faces)
+[2026-11-29T12:36:26]     body 'bottom': properties
+[2026-11-29T12:36:26]     body 'bottom': mesh (132 faces)
+[2026-11-29T12:36:27]     body 'Body176': properties
+[2026-11-29T12:36:27]     body 'Body176': mesh (6 faces)
+[2026-11-29T12:36:27]     body 'bottom_socket_mold': properties
+[2026-11-29T12:36:27]     body 'bottom_socket_mold': mesh (99 faces)
+[2026-11-29T12:36:27]     body 'Body178': properties
+[2026-11-29T12:36:27]     body 'Body178': mesh (13 faces)
+[2026-11-29T12:36:27]     body 'top_socket_mold': properties
+[2026-11-29T12:36:27]     body 'top_socket_mold': mesh (85 faces)
+[2026-11-29T12:36:27]     body 'Body180': properties
+[2026-11-29T12:36:27]     body 'Body180': mesh (17 faces)
+[2026-11-29T12:36:27]     body 'bottom_socket_mold (1)': properties
+[2026-11-29T12:36:27]     body 'bottom_socket_mold (1)': mesh (3 faces)
+[2026-11-29T12:36:27]     body 'bottom_socket_mold (2)': properties
+[2026-11-29T12:36:27]     body 'bottom_socket_mold (2)': mesh (3 faces)
+[2026-11-29T12:36:27]     body 'powerboard_placeholder': properties
+[2026-11-29T12:36:27]     body 'powerboard_placeholder': mesh (31 faces)
+[2026-11-29T12:36:27]     body 'battery_casing extruder': properties
+[2026-11-29T12:36:27]     body 'battery_casing extruder': mesh (6 faces)
+[2026-11-29T12:36:27]     body 'Body197': properties
+[2026-11-29T12:36:27]     body 'Body197': mesh (5 faces)
+[2026-11-29T12:36:27]     body 'Body199': properties
+[2026-11-29T12:36:27]     body 'Body199': mesh (4 faces)
+[2026-11-29T12:36:27]     body 'Body202': properties
+[2026-11-29T12:36:27]     body 'Body202': mesh (4 faces)
+[2026-11-29T12:36:27]     body 'hinge modifier (1) (1)': properties
+[2026-11-29T12:36:27]     body 'hinge modifier (1) (1)': mesh (118 faces)
+[2026-11-29T12:36:27]     mesh body 'man.obj'
+[2026-11-29T12:36:28] part 536/940: biomimetic forearm:1+Prosthesis Battery Li-Ion 18650 4S1P:2
+[2026-11-29T12:36:28]     body 'Body1': properties
+[2026-11-29T12:36:28]     body 'Body1': mesh (45 faces)
+[2026-11-29T12:36:28] part 537/940: biomimetic forearm:1+structure assembly:1
+[2026-11-29T12:36:28]     body 'Body1': properties
+[2026-11-29T12:36:28]     body 'Body1': mesh (4 faces)
+[2026-11-29T12:36:28]     body 'Body10': properties
+[2026-11-29T12:36:28]     body 'Body10': mesh (29 faces)
+[2026-11-29T12:36:28] part 538/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1
+[2026-11-29T12:36:28] part 539/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Big gear:1
+[2026-11-29T12:36:28]     body 'Body1': properties
+[2026-11-29T12:36:28]     body 'Body1': mesh (304 faces)
+[2026-11-29T12:36:28] part 540/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Big gear:1+Big:1
+[2026-11-29T12:36:28]     body 'Body1': properties
+[2026-11-29T12:36:28]     body 'Body1': mesh (302 faces)
+[2026-11-29T12:36:28] part 541/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+double gear:1
+[2026-11-29T12:36:28]     body 'Body2': properties
+[2026-11-29T12:36:28]     body 'Body2': mesh (433 faces)
+[2026-11-29T12:36:29] part 542/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+double gear:1+Big gear:1
+[2026-11-29T12:36:29]     body 'Body1': properties
+[2026-11-29T12:36:29]     body 'Body1': mesh (304 faces)
+[2026-11-29T12:36:29] part 543/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+double gear:1+Big gear:1+Big:1
+[2026-11-29T12:36:29]     body 'Body1': properties
+[2026-11-29T12:36:29]     body 'Body1': mesh (302 faces)
+[2026-11-29T12:36:29] part 544/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+double gear:1+small gear:1
+[2026-11-29T12:36:29] part 545/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+double gear:1+small gear:1+Component2:1
+[2026-11-29T12:36:29]     body 'Body1': properties
+[2026-11-29T12:36:29]     body 'Body1': mesh (126 faces)
+[2026-11-29T12:36:29] part 546/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+double gear:2
+[2026-11-29T12:36:29]     body 'Body2': properties
+[2026-11-29T12:36:29]     body 'Body2': mesh (433 faces)
+[2026-11-29T12:36:29] part 547/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+double gear:2+Big gear:1
+[2026-11-29T12:36:29]     body 'Body1': properties
+[2026-11-29T12:36:29]     body 'Body1': mesh (304 faces)
+[2026-11-29T12:36:29] part 548/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+double gear:2+Big gear:1+Big:1
+[2026-11-29T12:36:29]     body 'Body1': properties
+[2026-11-29T12:36:29]     body 'Body1': mesh (302 faces)
+[2026-11-29T12:36:29] part 549/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+double gear:2+small gear:1
+[2026-11-29T12:36:29] part 550/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+double gear:2+small gear:1+Component2:1
+[2026-11-29T12:36:29]     body 'Body1': properties
+[2026-11-29T12:36:29]     body 'Body1': mesh (126 faces)
+[2026-11-29T12:36:30] part 551/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Coque:1
+[2026-11-29T12:36:30]     body 'Body1': properties
+[2026-11-29T12:36:30]     body 'Body1': mesh (49 faces)
+[2026-11-29T12:36:30] part 552/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Coque:1+SUPPORT:1
+[2026-11-29T12:36:30]     body 'Body1': properties
+[2026-11-29T12:36:30]     body 'Body1': mesh (20 faces)
+[2026-11-29T12:36:30] part 553/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Coque:1+SUPPORT:1+attache:1
+[2026-11-29T12:36:30] part 554/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Coque:2
+[2026-11-29T12:36:30]     body 'Body1': properties
+[2026-11-29T12:36:30]     body 'Body1': mesh (49 faces)
+[2026-11-29T12:36:30] part 555/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Coque:2+SUPPORT:1
+[2026-11-29T12:36:30]     body 'Body1': properties
+[2026-11-29T12:36:30]     body 'Body1': mesh (20 faces)
+[2026-11-29T12:36:30] part 556/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Coque:2+SUPPORT:1+attache:1
+[2026-11-29T12:36:30] part 557/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Axe mort:1
+[2026-11-29T12:36:30]     body 'Body1': properties
+[2026-11-29T12:36:30]     body 'Body1': mesh (3 faces)
+[2026-11-29T12:36:30] part 558/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Axe hand [3d printed]:1
+[2026-11-29T12:36:30]     body 'Body1': properties
+[2026-11-29T12:36:30]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:30] part 559/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Big gear Hand:1
+[2026-11-29T12:36:30]     body 'Body1': properties
+[2026-11-29T12:36:30]     body 'Body1': mesh (318 faces)
+[2026-11-29T12:36:30] part 560/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Big gear Hand:1+Big:1
+[2026-11-29T12:36:30]     body 'Body1': properties
+[2026-11-29T12:36:30]     body 'Body1': mesh (302 faces)
+[2026-11-29T12:36:30] part 561/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Accroche axe hand:1
+[2026-11-29T12:36:30]     body 'Body2': properties
+[2026-11-29T12:36:30]     body 'Body2': mesh (51 faces)
+[2026-11-29T12:36:30] part 562/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+bloqueur axe hand:1
+[2026-11-29T12:36:30]     body 'Body1': properties
+[2026-11-29T12:36:30]     body 'Body1': mesh (4 faces)
+[2026-11-29T12:36:30] part 563/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+small gear motor:1
+[2026-11-29T12:36:30] part 564/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+small gear motor:1+Component2:1
+[2026-11-29T12:36:30]     body 'Body1': properties
+[2026-11-29T12:36:30]     body 'Body1': mesh (127 faces)
+[2026-11-29T12:36:30] part 565/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+small gear motor:2
+[2026-11-29T12:36:30] part 566/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+small gear motor:2+Component2:1
+[2026-11-29T12:36:30]     body 'Body1': properties
+[2026-11-29T12:36:30]     body 'Body1': mesh (127 faces)
+[2026-11-29T12:36:30] part 567/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Assemblage:1
+[2026-11-29T12:36:30] part 568/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Assemblage:1+Interface finale:1
+[2026-11-29T12:36:30]     body 'Body1': properties
+[2026-11-29T12:36:30]     body 'Body1': mesh (41 faces)
+[2026-11-29T12:36:30] part 569/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Assemblage:1+Lame commande nouvelle:1
+[2026-11-29T12:36:30]     body 'Body1': properties
+[2026-11-29T12:36:30]     body 'Body1': mesh (24 faces)
+[2026-11-29T12:36:30] part 570/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Assemblage:1+Lame esclave nouvelle:1
+[2026-11-29T12:36:30]     body 'Body1': properties
+[2026-11-29T12:36:30]     body 'Body1': mesh (18 faces)
+[2026-11-29T12:36:30] part 571/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Assemblage:1+pin:1
+[2026-11-29T12:36:30]     body 'Body1': properties
+[2026-11-29T12:36:30]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:30] part 572/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Assemblage:1+pin:2
+[2026-11-29T12:36:30]     body 'Body1': properties
+[2026-11-29T12:36:30]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:30] part 573/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Assemblage:1+Ressort:1
+[2026-11-29T12:36:30]     body 'Body1': properties
+[2026-11-29T12:36:30]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:30] part 574/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Assemblage:1+Ressort:2
+[2026-11-29T12:36:30]     body 'Body1': properties
+[2026-11-29T12:36:31]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:31] part 575/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:1
+[2026-11-29T12:36:31] part 576/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:1+14GPT 203:1:1
+[2026-11-29T12:36:31]     body 'Body1': properties
+[2026-11-29T12:36:31]     body 'Body1': mesh (30 faces)
+[2026-11-29T12:36:31] part 577/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:1+Encodeur IEP3-4096:1
+[2026-11-29T12:36:31]     body 'Body1': properties
+[2026-11-29T12:36:31]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:31] part 578/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:1+1218X012SXR:1
+[2026-11-29T12:36:31]     body 'Body1': properties
+[2026-11-29T12:36:31]     body 'Body1': mesh (72 faces)
+[2026-11-29T12:36:31] part 579/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:2
+[2026-11-29T12:36:31] part 580/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:2+14GPT 203:1:1
+[2026-11-29T12:36:31]     body 'Body1': properties
+[2026-11-29T12:36:31]     body 'Body1': mesh (30 faces)
+[2026-11-29T12:36:31] part 581/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:2+Encodeur IEP3-4096:1
+[2026-11-29T12:36:31]     body 'Body1': properties
+[2026-11-29T12:36:31]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:31] part 582/940: biomimetic forearm:1+structure assembly:1+Configuration 1:1+Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:2+1218X012SXR:1
+[2026-11-29T12:36:31]     body 'Body1': properties
+[2026-11-29T12:36:31]     body 'Body1': mesh (72 faces)
+[2026-11-29T12:36:31] part 583/940: biomimetic forearm:1+structure assembly:1+Socket 2nd semester:1
+[2026-11-29T12:36:31]     body 'MeshBody1': properties
+[2026-11-29T12:36:31]     body 'MeshBody1': mesh (23 faces)
+[2026-11-29T12:36:31]     body 'Body9': properties
+[2026-11-29T12:36:31]     body 'Body9': mesh (1 faces)
+[2026-11-29T12:36:31]     body 'Body15': properties
+[2026-11-29T12:36:31]     body 'Body15': mesh (49 faces)
+[2026-11-29T12:36:31] part 584/940: biomimetic forearm:1+structure assembly:1+simplified shell:1
+[2026-11-29T12:36:31]     body 'Body1': properties
+[2026-11-29T12:36:31]     body 'Body1': mesh (24 faces)
+[2026-11-29T12:36:32]     body 'Body3': properties
+[2026-11-29T12:36:32]     body 'Body3': mesh (22 faces)
+[2026-11-29T12:36:32] part 585/940: biomimetic forearm:1+wrist_protection:1
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (57 faces)
+[2026-11-29T12:36:32] part 586/940: biomimetic forearm:1+wrist_protection:1+SUPPORT:1
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (20 faces)
+[2026-11-29T12:36:32] part 587/940: biomimetic forearm:1+wrist_protection:1+SUPPORT:1+attache:1
+[2026-11-29T12:36:32] part 588/940: biomimetic forearm:1+wrist_protection:2
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (57 faces)
+[2026-11-29T12:36:32] part 589/940: biomimetic forearm:1+wrist_protection:2+SUPPORT:1
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (20 faces)
+[2026-11-29T12:36:32] part 590/940: biomimetic forearm:1+wrist_protection:2+SUPPORT:1+attache:1
+[2026-11-29T12:36:32] part 591/940: biomimetic forearm:1+°Coque2o:1
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (83 faces)
+[2026-11-29T12:36:32] part 592/940: biomimetic forearm:1+°Coque2o:1+SUPPORT:1
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (10 faces)
+[2026-11-29T12:36:32] part 593/940: biomimetic forearm:1+°Coque2o:1+SUPPORT:1+attache:1
+[2026-11-29T12:36:32] part 594/940: biomimetic forearm:1+°Coque2o:2
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (83 faces)
+[2026-11-29T12:36:32] part 595/940: biomimetic forearm:1+°Coque2o:2+SUPPORT:1
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (10 faces)
+[2026-11-29T12:36:32] part 596/940: biomimetic forearm:1+°Coque2o:2+SUPPORT:1+attache:1
+[2026-11-29T12:36:32] part 597/940: biomimetic forearm:1+power_board:1
+[2026-11-29T12:36:32] part 598/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):1
+[2026-11-29T12:36:32] part 599/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):1+C_0603_1608Metric:1
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:32] part 600/940: biomimetic forearm:1+power_board:1+TPS25921LD_eFuse5V:1
+[2026-11-29T12:36:32] part 601/940: biomimetic forearm:1+power_board:1+TPS25921LD_eFuse5V:1+D0008A_ASM:1
+[2026-11-29T12:36:32] part 602/940: biomimetic forearm:1+power_board:1+TPS25921LD_eFuse5V:1+D0008A_ASM:1+BODY-SO:1
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (56 faces)
+[2026-11-29T12:36:32] part 603/940: biomimetic forearm:1+power_board:1+TPS25921LD_eFuse5V:1+D0008A_ASM:1+LEAD-D0008A:1
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (13 faces)
+[2026-11-29T12:36:32] part 604/940: biomimetic forearm:1+power_board:1+TPS25921LD_eFuse5V:1+D0008A_ASM:1+LEAD-D0008A:2
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (13 faces)
+[2026-11-29T12:36:32] part 605/940: biomimetic forearm:1+power_board:1+TPS25921LD_eFuse5V:1+D0008A_ASM:1+LEAD-D0008A:3
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (13 faces)
+[2026-11-29T12:36:32] part 606/940: biomimetic forearm:1+power_board:1+TPS25921LD_eFuse5V:1+D0008A_ASM:1+LEAD-D0008A:4
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (13 faces)
+[2026-11-29T12:36:32] part 607/940: biomimetic forearm:1+power_board:1+TPS25921LD_eFuse5V:1+D0008A_ASM:1+LEAD-D0008A:5
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (13 faces)
+[2026-11-29T12:36:32] part 608/940: biomimetic forearm:1+power_board:1+TPS25921LD_eFuse5V:1+D0008A_ASM:1+LEAD-D0008A:6
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (13 faces)
+[2026-11-29T12:36:32] part 609/940: biomimetic forearm:1+power_board:1+TPS25921LD_eFuse5V:1+D0008A_ASM:1+LEAD-D0008A:7
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (13 faces)
+[2026-11-29T12:36:32] part 610/940: biomimetic forearm:1+power_board:1+TPS25921LD_eFuse5V:1+D0008A_ASM:1+LEAD-D0008A:8
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (13 faces)
+[2026-11-29T12:36:32] part 611/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):1
+[2026-11-29T12:36:32] part 612/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):1+R_0402_1005Metric:1
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:32] part 613/940: biomimetic forearm:1+power_board:1+Conn_12V_2A_504050-0291:1
+[2026-11-29T12:36:32] part 614/940: biomimetic forearm:1+power_board:1+Conn_12V_2A_504050-0291:1+5040500291:1
+[2026-11-29T12:36:32] part 615/940: biomimetic forearm:1+power_board:1+Conn_12V_2A_504050-0291:1+5040500291:1+SOLID:1
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (226 faces)
+[2026-11-29T12:36:32] part 616/940: biomimetic forearm:1+power_board:1+Conn_12V_2A_504050-0291:1+5040500291:1+COMPOUND:1
+[2026-11-29T12:36:32] part 617/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1
+[2026-11-29T12:36:32] part 618/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1
+[2026-11-29T12:36:32] part 619/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+BODY-QFN:1
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (154 faces)
+[2026-11-29T12:36:32] part 620/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1
+[2026-11-29T12:36:32] part 621/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (1):1
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (15 faces)
+[2026-11-29T12:36:32] part 622/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (2):1
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:32] part 623/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (3):1
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:32] part 624/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (4):1
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:32] part 625/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (5):1
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:32] part 626/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (6):1
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:32] part 627/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (7):1
+[2026-11-29T12:36:32]     body 'Body1': properties
+[2026-11-29T12:36:32]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 628/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (8):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 629/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (9):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 630/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (10):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 631/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (11):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 632/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (12):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 633/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (13):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 634/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (14):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 635/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (15):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 636/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (16):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 637/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (17):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 638/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (18):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 639/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (19):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 640/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (20):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 641/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (21):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 642/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (22):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 643/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (23):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 644/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (24):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 645/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (25):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 646/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (26):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:33] part 647/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (27):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:33] part 648/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (28):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:33] part 649/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (29):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:33] part 650/940: biomimetic forearm:1+power_board:1+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (30):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (15 faces)
+[2026-11-29T12:36:33] part 651/940: biomimetic forearm:1+power_board:1+MotorChip:1
+[2026-11-29T12:36:33] part 652/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1
+[2026-11-29T12:36:33] part 653/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1
+[2026-11-29T12:36:33] part 654/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (31):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 655/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (32):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:33] part 656/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (33):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:33] part 657/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (34):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:33] part 658/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (35):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:33] part 659/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (36):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:33] part 660/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (37):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:33] part 661/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (38):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 662/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (39):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 663/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (40):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 664/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (41):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:33] part 665/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (42):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:33] part 666/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (43):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (9 faces)
+[2026-11-29T12:36:33] part 667/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (44):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:33] part 668/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (45):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 669/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (46):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 670/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (47):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 671/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (48):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:33] part 672/940: biomimetic forearm:1+power_board:1+MotorChip:1+RNV0018B_ASM:1+BODY-QFN (1):1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (99 faces)
+[2026-11-29T12:36:33] part 673/940: biomimetic forearm:1+power_board:1+conn_12V_6A_205338-0002:1
+[2026-11-29T12:36:33] part 674/940: biomimetic forearm:1+power_board:1+conn_12V_6A_205338-0002:1+205338-0002:1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (142 faces)
+[2026-11-29T12:36:33] part 675/940: biomimetic forearm:1+power_board:1+pow57BD_PCB:1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (22 faces)
+[2026-11-29T12:36:33] part 676/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):2
+[2026-11-29T12:36:33] part 677/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):2+R_0402_1005Metric:1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:33] part 678/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):3
+[2026-11-29T12:36:33] part 679/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):3+R_0402_1005Metric:1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:33] part 680/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):4
+[2026-11-29T12:36:33] part 681/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):4+R_0402_1005Metric:1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:33] part 682/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):5
+[2026-11-29T12:36:33] part 683/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):5+R_0402_1005Metric:1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:33] part 684/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):2
+[2026-11-29T12:36:33] part 685/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):2+C_0603_1608Metric:1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:33] part 686/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):6
+[2026-11-29T12:36:33] part 687/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):6+R_0402_1005Metric:1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:33] part 688/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):7
+[2026-11-29T12:36:33] part 689/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):7+R_0402_1005Metric:1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:33] part 690/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):8
+[2026-11-29T12:36:33] part 691/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):8+R_0402_1005Metric:1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:33] part 692/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):9
+[2026-11-29T12:36:33] part 693/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):9+R_0402_1005Metric:1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:33] part 694/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):10
+[2026-11-29T12:36:33] part 695/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):10+R_0402_1005Metric:1
+[2026-11-29T12:36:33]     body 'Body1': properties
+[2026-11-29T12:36:33]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:34] part 696/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):11
+[2026-11-29T12:36:34] part 697/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):11+R_0402_1005Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:34] part 698/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):3
+[2026-11-29T12:36:34] part 699/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):3+C_0603_1608Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:34] part 700/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):12
+[2026-11-29T12:36:34] part 701/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):12+R_0402_1005Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:34] part 702/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):4
+[2026-11-29T12:36:34] part 703/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):4+C_0603_1608Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:34] part 704/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):5
+[2026-11-29T12:36:34] part 705/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):5+C_0603_1608Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:34] part 706/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):6
+[2026-11-29T12:36:34] part 707/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):6+C_0603_1608Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:34] part 708/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):7
+[2026-11-29T12:36:34] part 709/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):7+C_0603_1608Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:34] part 710/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):8
+[2026-11-29T12:36:34] part 711/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):8+C_0603_1608Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:34] part 712/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):13
+[2026-11-29T12:36:34] part 713/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):13+R_0402_1005Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:34] part 714/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):9
+[2026-11-29T12:36:34] part 715/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):9+C_0603_1608Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:34] part 716/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):10
+[2026-11-29T12:36:34] part 717/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):10+C_0603_1608Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:34] part 718/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):14
+[2026-11-29T12:36:34] part 719/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):14+R_0402_1005Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:34] part 720/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):15
+[2026-11-29T12:36:34] part 721/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):15+R_0402_1005Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:34] part 722/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):16
+[2026-11-29T12:36:34] part 723/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):16+R_0402_1005Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:34] part 724/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):11
+[2026-11-29T12:36:34] part 725/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):11+C_0603_1608Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:34] part 726/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):17
+[2026-11-29T12:36:34] part 727/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):17+R_0402_1005Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:34] part 728/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):18
+[2026-11-29T12:36:34] part 729/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):18+R_0402_1005Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:34] part 730/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):19
+[2026-11-29T12:36:34] part 731/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):19+R_0402_1005Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:34] part 732/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):20
+[2026-11-29T12:36:34] part 733/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):20+R_0402_1005Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:34] part 734/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):12
+[2026-11-29T12:36:34] part 735/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):12+C_0603_1608Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:34] part 736/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):13
+[2026-11-29T12:36:34] part 737/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):13+C_0603_1608Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:34] part 738/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):14
+[2026-11-29T12:36:34] part 739/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):14+C_0603_1608Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:34] part 740/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):15
+[2026-11-29T12:36:34] part 741/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):15+C_0603_1608Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:34] part 742/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):16
+[2026-11-29T12:36:34] part 743/940: biomimetic forearm:1+power_board:1+C_0603_1608Metric (1):16+C_0603_1608Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:34] part 744/940: biomimetic forearm:1+power_board:1+Conn_12V_2A_504050-0291:2
+[2026-11-29T12:36:34] part 745/940: biomimetic forearm:1+power_board:1+Conn_12V_2A_504050-0291:2+5040500291:1
+[2026-11-29T12:36:34] part 746/940: biomimetic forearm:1+power_board:1+Conn_12V_2A_504050-0291:2+5040500291:1+SOLID:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (226 faces)
+[2026-11-29T12:36:34] part 747/940: biomimetic forearm:1+power_board:1+Conn_12V_2A_504050-0291:2+5040500291:1+COMPOUND:1
+[2026-11-29T12:36:34] part 748/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):21
+[2026-11-29T12:36:34] part 749/940: biomimetic forearm:1+power_board:1+R_0402_1005Metric (1):21+R_0402_1005Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:34] part 750/940: biomimetic forearm:1+Hexagon Socket Head Cap Screw DIN 912 - M2 x 0.4 x 5 Steel 4.6 Plain:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (19 faces)
+[2026-11-29T12:36:34] part 751/940: biomimetic forearm:1+Hexagon Socket Head Cap Screw DIN 912 - M2 x 0.4 x 5 Steel 4.6 Plain:2
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (19 faces)
+[2026-11-29T12:36:34] part 752/940: biomimetic forearm:1+Hexagon Socket Head Cap Screw DIN 912 - M2 x 0.4 x 5 Steel 4.6 Plain:3
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (19 faces)
+[2026-11-29T12:36:34] part 753/940: biomimetic forearm:1+Hexagon Socket Head Cap Screw DIN 912 - M2 x 0.4 x 5 Steel 4.6 Plain:4
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (19 faces)
+[2026-11-29T12:36:34] part 754/940: biomimetic forearm:1+power_board:2
+[2026-11-29T12:36:34] part 755/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):1
+[2026-11-29T12:36:34] part 756/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):1+C_0603_1608Metric:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:34] part 757/940: biomimetic forearm:1+power_board:2+TPS25921LD_eFuse5V:1
+[2026-11-29T12:36:34] part 758/940: biomimetic forearm:1+power_board:2+TPS25921LD_eFuse5V:1+D0008A_ASM:1
+[2026-11-29T12:36:34] part 759/940: biomimetic forearm:1+power_board:2+TPS25921LD_eFuse5V:1+D0008A_ASM:1+BODY-SO:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (56 faces)
+[2026-11-29T12:36:34] part 760/940: biomimetic forearm:1+power_board:2+TPS25921LD_eFuse5V:1+D0008A_ASM:1+LEAD-D0008A:1
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (13 faces)
+[2026-11-29T12:36:34] part 761/940: biomimetic forearm:1+power_board:2+TPS25921LD_eFuse5V:1+D0008A_ASM:1+LEAD-D0008A:2
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (13 faces)
+[2026-11-29T12:36:34] part 762/940: biomimetic forearm:1+power_board:2+TPS25921LD_eFuse5V:1+D0008A_ASM:1+LEAD-D0008A:3
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (13 faces)
+[2026-11-29T12:36:34] part 763/940: biomimetic forearm:1+power_board:2+TPS25921LD_eFuse5V:1+D0008A_ASM:1+LEAD-D0008A:4
+[2026-11-29T12:36:34]     body 'Body1': properties
+[2026-11-29T12:36:34]     body 'Body1': mesh (13 faces)
+[2026-11-29T12:36:35] part 764/940: biomimetic forearm:1+power_board:2+TPS25921LD_eFuse5V:1+D0008A_ASM:1+LEAD-D0008A:5
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (13 faces)
+[2026-11-29T12:36:35] part 765/940: biomimetic forearm:1+power_board:2+TPS25921LD_eFuse5V:1+D0008A_ASM:1+LEAD-D0008A:6
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (13 faces)
+[2026-11-29T12:36:35] part 766/940: biomimetic forearm:1+power_board:2+TPS25921LD_eFuse5V:1+D0008A_ASM:1+LEAD-D0008A:7
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (13 faces)
+[2026-11-29T12:36:35] part 767/940: biomimetic forearm:1+power_board:2+TPS25921LD_eFuse5V:1+D0008A_ASM:1+LEAD-D0008A:8
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (13 faces)
+[2026-11-29T12:36:35] part 768/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):1
+[2026-11-29T12:36:35] part 769/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):1+R_0402_1005Metric:1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:35] part 770/940: biomimetic forearm:1+power_board:2+Conn_12V_2A_504050-0291:1
+[2026-11-29T12:36:35] part 771/940: biomimetic forearm:1+power_board:2+Conn_12V_2A_504050-0291:1+5040500291:1
+[2026-11-29T12:36:35] part 772/940: biomimetic forearm:1+power_board:2+Conn_12V_2A_504050-0291:1+5040500291:1+SOLID:1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (226 faces)
+[2026-11-29T12:36:35] part 773/940: biomimetic forearm:1+power_board:2+Conn_12V_2A_504050-0291:1+5040500291:1+COMPOUND:1
+[2026-11-29T12:36:35] part 774/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1
+[2026-11-29T12:36:35] part 775/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1
+[2026-11-29T12:36:35] part 776/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+BODY-QFN:1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (154 faces)
+[2026-11-29T12:36:35] part 777/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1
+[2026-11-29T12:36:35] part 778/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (1):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (15 faces)
+[2026-11-29T12:36:35] part 779/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (2):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 780/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (3):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 781/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (4):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 782/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (5):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 783/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (6):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 784/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (7):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 785/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (8):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 786/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (9):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 787/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (10):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 788/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (11):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 789/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (12):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 790/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (13):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 791/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (14):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 792/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (15):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 793/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (16):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 794/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (17):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 795/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (18):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 796/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (19):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 797/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (20):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 798/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (21):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 799/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (22):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 800/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (23):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 801/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (24):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 802/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (25):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 803/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (26):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:35] part 804/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (27):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:35] part 805/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (28):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:35] part 806/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (29):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:35] part 807/940: biomimetic forearm:1+power_board:2+TPS259807ONRGER_eFuse12V:1+RGE0024M_ASM:1+FRAME-RGE0024M:1+SOLID (30):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (15 faces)
+[2026-11-29T12:36:35] part 808/940: biomimetic forearm:1+power_board:2+MotorChip:1
+[2026-11-29T12:36:35] part 809/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1
+[2026-11-29T12:36:35] part 810/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1
+[2026-11-29T12:36:35] part 811/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (31):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 812/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (32):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:35] part 813/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (33):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:35] part 814/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (34):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:35] part 815/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (35):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:35] part 816/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (36):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:35] part 817/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (37):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:35] part 818/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (38):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 819/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (39):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 820/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (40):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 821/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (41):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:35] part 822/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (42):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:35] part 823/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (43):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (9 faces)
+[2026-11-29T12:36:35] part 824/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (44):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (8 faces)
+[2026-11-29T12:36:35] part 825/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (45):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 826/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (46):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 827/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (47):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 828/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1+FRAME-RNV0018B:1+SOLID (48):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:35] part 829/940: biomimetic forearm:1+power_board:2+MotorChip:1+RNV0018B_ASM:1+BODY-QFN (1):1
+[2026-11-29T12:36:35]     body 'Body1': properties
+[2026-11-29T12:36:35]     body 'Body1': mesh (99 faces)
+[2026-11-29T12:36:35] part 830/940: biomimetic forearm:1+power_board:2+conn_12V_6A_205338-0002:1
+[2026-11-29T12:36:36] part 831/940: biomimetic forearm:1+power_board:2+conn_12V_6A_205338-0002:1+205338-0002:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (142 faces)
+[2026-11-29T12:36:36] part 832/940: biomimetic forearm:1+power_board:2+pow57BD_PCB:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (22 faces)
+[2026-11-29T12:36:36] part 833/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):2
+[2026-11-29T12:36:36] part 834/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):2+R_0402_1005Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:36] part 835/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):3
+[2026-11-29T12:36:36] part 836/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):3+R_0402_1005Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:36] part 837/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):4
+[2026-11-29T12:36:36] part 838/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):4+R_0402_1005Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:36] part 839/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):5
+[2026-11-29T12:36:36] part 840/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):5+R_0402_1005Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:36] part 841/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):2
+[2026-11-29T12:36:36] part 842/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):2+C_0603_1608Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:36] part 843/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):6
+[2026-11-29T12:36:36] part 844/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):6+R_0402_1005Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:36] part 845/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):7
+[2026-11-29T12:36:36] part 846/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):7+R_0402_1005Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:36] part 847/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):8
+[2026-11-29T12:36:36] part 848/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):8+R_0402_1005Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:36] part 849/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):9
+[2026-11-29T12:36:36] part 850/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):9+R_0402_1005Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:36] part 851/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):10
+[2026-11-29T12:36:36] part 852/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):10+R_0402_1005Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:36] part 853/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):11
+[2026-11-29T12:36:36] part 854/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):11+R_0402_1005Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:36] part 855/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):3
+[2026-11-29T12:36:36] part 856/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):3+C_0603_1608Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:36] part 857/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):12
+[2026-11-29T12:36:36] part 858/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):12+R_0402_1005Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:36] part 859/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):4
+[2026-11-29T12:36:36] part 860/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):4+C_0603_1608Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:36] part 861/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):5
+[2026-11-29T12:36:36] part 862/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):5+C_0603_1608Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:36] part 863/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):6
+[2026-11-29T12:36:36] part 864/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):6+C_0603_1608Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:36] part 865/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):7
+[2026-11-29T12:36:36] part 866/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):7+C_0603_1608Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:36] part 867/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):8
+[2026-11-29T12:36:36] part 868/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):8+C_0603_1608Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:36] part 869/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):13
+[2026-11-29T12:36:36] part 870/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):13+R_0402_1005Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:36] part 871/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):9
+[2026-11-29T12:36:36] part 872/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):9+C_0603_1608Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:36] part 873/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):10
+[2026-11-29T12:36:36] part 874/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):10+C_0603_1608Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:36] part 875/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):14
+[2026-11-29T12:36:36] part 876/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):14+R_0402_1005Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:36] part 877/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):15
+[2026-11-29T12:36:36] part 878/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):15+R_0402_1005Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:36] part 879/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):16
+[2026-11-29T12:36:36] part 880/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):16+R_0402_1005Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:36] part 881/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):11
+[2026-11-29T12:36:36] part 882/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):11+C_0603_1608Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:36] part 883/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):17
+[2026-11-29T12:36:36] part 884/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):17+R_0402_1005Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:36] part 885/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):18
+[2026-11-29T12:36:36] part 886/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):18+R_0402_1005Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:36] part 887/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):19
+[2026-11-29T12:36:36] part 888/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):19+R_0402_1005Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:36] part 889/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):20
+[2026-11-29T12:36:36] part 890/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):20+R_0402_1005Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:36] part 891/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):12
+[2026-11-29T12:36:36] part 892/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):12+C_0603_1608Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:36] part 893/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):13
+[2026-11-29T12:36:36] part 894/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):13+C_0603_1608Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:36] part 895/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):14
+[2026-11-29T12:36:36] part 896/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):14+C_0603_1608Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:36] part 897/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):15
+[2026-11-29T12:36:36] part 898/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):15+C_0603_1608Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:36] part 899/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):16
+[2026-11-29T12:36:36] part 900/940: biomimetic forearm:1+power_board:2+C_0603_1608Metric (1):16+C_0603_1608Metric:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (28 faces)
+[2026-11-29T12:36:36] part 901/940: biomimetic forearm:1+power_board:2+Conn_12V_2A_504050-0291:2
+[2026-11-29T12:36:36] part 902/940: biomimetic forearm:1+power_board:2+Conn_12V_2A_504050-0291:2+5040500291:1
+[2026-11-29T12:36:36] part 903/940: biomimetic forearm:1+power_board:2+Conn_12V_2A_504050-0291:2+5040500291:1+SOLID:1
+[2026-11-29T12:36:36]     body 'Body1': properties
+[2026-11-29T12:36:36]     body 'Body1': mesh (226 faces)
+[2026-11-29T12:36:37] part 904/940: biomimetic forearm:1+power_board:2+Conn_12V_2A_504050-0291:2+5040500291:1+COMPOUND:1
+[2026-11-29T12:36:37] part 905/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):21
+[2026-11-29T12:36:37] part 906/940: biomimetic forearm:1+power_board:2+R_0402_1005Metric (1):21+R_0402_1005Metric:1
+[2026-11-29T12:36:37]     body 'Body1': properties
+[2026-11-29T12:36:37]     body 'Body1': mesh (26 faces)
+[2026-11-29T12:36:37] part 907/940: assemblage2:1
+[2026-11-29T12:36:37] part 908/940: assemblage2:1+°Axe hand 2:1
+[2026-11-29T12:36:37]     body 'Body1': properties
+[2026-11-29T12:36:37]     body 'Body1': mesh (11 faces)
+[2026-11-29T12:36:37] part 909/940: assemblage2:1+entretoise:1
+[2026-11-29T12:36:37]     body 'Body1': properties
+[2026-11-29T12:36:37]     body 'Body1': mesh (6 faces)
+[2026-11-29T12:36:37] part 910/940: assemblage2:1+°Coque 2:1
+[2026-11-29T12:36:37]     body 'Body1': properties
+[2026-11-29T12:36:37]     body 'Body1': mesh (89 faces)
+[2026-11-29T12:36:37]     body 'Body1 (Context2)': properties
+[2026-11-29T12:36:37]     body 'Body1 (Context2)': mesh (20 faces)
+[2026-11-29T12:36:37] part 911/940: assemblage2:1+°Coque 2:1+SUPPORT:1
+[2026-11-29T12:36:37]     body 'Body1': properties
+[2026-11-29T12:36:37]     body 'Body1': mesh (27 faces)
+[2026-11-29T12:36:37] part 912/940: assemblage2:1+°Coque 2:1+SUPPORT:1+attache:1
+[2026-11-29T12:36:37] part 913/940: assemblage2:1+bearing:1
+[2026-11-29T12:36:37]     body 'Body1': properties
+[2026-11-29T12:36:37]     body 'Body1': mesh (4 faces)
+[2026-11-29T12:36:37] part 914/940: assemblage2:1+°Big gear 2 bearing balls:1
+[2026-11-29T12:36:37]     body 'Body1': properties
+[2026-11-29T12:36:37]     body 'Body1': mesh (317 faces)
+[2026-11-29T12:36:37] part 915/940: assemblage2:1+°Big gear 2 bearing balls:1+Big:1
+[2026-11-29T12:36:37]     body 'Body1': properties
+[2026-11-29T12:36:37]     body 'Body1': mesh (302 faces)
+[2026-11-29T12:36:37] part 916/940: assemblage2:1+bearing:2
+[2026-11-29T12:36:37]     body 'Body1': properties
+[2026-11-29T12:36:37]     body 'Body1': mesh (4 faces)
+[2026-11-29T12:36:37] part 917/940: assemblage2:1+axe:1
+[2026-11-29T12:36:37]     body 'Body1': properties
+[2026-11-29T12:36:37]     body 'Body1': mesh (5 faces)
+[2026-11-29T12:36:37] part 918/940: assemblage2:1+°double gear:1
+[2026-11-29T12:36:37]     body 'Body2': properties
+[2026-11-29T12:36:37]     body 'Body2': mesh (433 faces)
+[2026-11-29T12:36:37] part 919/940: assemblage2:1+°double gear:1+Big gear:1
+[2026-11-29T12:36:37]     body 'Body1': properties
+[2026-11-29T12:36:37]     body 'Body1': mesh (304 faces)
+[2026-11-29T12:36:37] part 920/940: assemblage2:1+°double gear:1+Big gear:1+Big:1
+[2026-11-29T12:36:37]     body 'Body1': properties
+[2026-11-29T12:36:38]     body 'Body1': mesh (302 faces)
+[2026-11-29T12:36:38] part 921/940: assemblage2:1+°double gear:1+small gear:1
+[2026-11-29T12:36:38] part 922/940: assemblage2:1+°double gear:1+small gear:1+Component2:1
+[2026-11-29T12:36:38]     body 'Body1': properties
+[2026-11-29T12:36:38]     body 'Body1': mesh (126 faces)
+[2026-11-29T12:36:38] part 923/940: assemblage2:1+°double gear:2
+[2026-11-29T12:36:38]     body 'Body2': properties
+[2026-11-29T12:36:38]     body 'Body2': mesh (433 faces)
+[2026-11-29T12:36:38] part 924/940: assemblage2:1+°double gear:2+Big gear:1
+[2026-11-29T12:36:38]     body 'Body1': properties
+[2026-11-29T12:36:38]     body 'Body1': mesh (304 faces)
+[2026-11-29T12:36:38] part 925/940: assemblage2:1+°double gear:2+Big gear:1+Big:1
+[2026-11-29T12:36:38]     body 'Body1': properties
+[2026-11-29T12:36:38]     body 'Body1': mesh (302 faces)
+[2026-11-29T12:36:38] part 926/940: assemblage2:1+°double gear:2+small gear:1
+[2026-11-29T12:36:38] part 927/940: assemblage2:1+°double gear:2+small gear:1+Component2:1
+[2026-11-29T12:36:38]     body 'Body1': properties
+[2026-11-29T12:36:38]     body 'Body1': mesh (126 faces)
+[2026-11-29T12:36:38] part 928/940: assemblage2:1+°Accroche axe hand 2:1
+[2026-11-29T12:36:38]     body 'Body6': properties
+[2026-11-29T12:36:38]     body 'Body6': mesh (32 faces)
+[2026-11-29T12:36:38] part 929/940: assemblage2:1+cachhe:1
+[2026-11-29T12:36:38]     body 'Body1': properties
+[2026-11-29T12:36:38]     body 'Body1': mesh (5 faces)
+[2026-11-29T12:36:38] part 930/940: assemblage2:1+protection:1
+[2026-11-29T12:36:38]     body 'Body2': properties
+[2026-11-29T12:36:38]     body 'Body2': mesh (14 faces)
+[2026-11-29T12:36:38] part 931/940: assemblage2:1+°Accroche axe hand 2:2
+[2026-11-29T12:36:38]     body 'Body6': properties
+[2026-11-29T12:36:38]     body 'Body6': mesh (32 faces)
+[2026-11-29T12:36:38] part 932/940: assemblage2:1+Moteur FE:1
+[2026-11-29T12:36:38]     body 'Body1': properties
+[2026-11-29T12:36:38]     body 'Body1': mesh (5 faces)
+[2026-11-29T12:36:38] part 933/940: assemblage2:1+Moteur FE:2
+[2026-11-29T12:36:38]     body 'Body1': properties
+[2026-11-29T12:36:38]     body 'Body1': mesh (5 faces)
+[2026-11-29T12:36:39] part 934/940: assemblage2:1+°Gear motor:1
+[2026-11-29T12:36:39] part 935/940: assemblage2:1+°Gear motor:1+Component2:1
+[2026-11-29T12:36:39]     body 'Body1': properties
+[2026-11-29T12:36:39]     body 'Body1': mesh (127 faces)
+[2026-11-29T12:36:39] part 936/940: assemblage2:1+°Gear motor:2
+[2026-11-29T12:36:39] part 937/940: assemblage2:1+°Gear motor:2+Component2:1
+[2026-11-29T12:36:39]     body 'Body1': properties
+[2026-11-29T12:36:39]     body 'Body1': mesh (127 faces)
+[2026-11-29T12:36:39] part 938/940: assemblage2:1+protection:2
+[2026-11-29T12:36:39]     body 'Body2': properties
+[2026-11-29T12:36:39]     body 'Body2': mesh (14 faces)
+[2026-11-29T12:36:39] part 939/940: assemblage2:1+°support:1
+[2026-11-29T12:36:39]     body 'Body1': properties
+[2026-11-29T12:36:39]     body 'Body1': mesh (20 faces)
+[2026-11-29T12:36:39] part 940/940: assemblage2:1+°support:2
+[2026-11-29T12:36:39]     body 'Body1': properties
+[2026-11-29T12:36:39]     body 'Body1': mesh (20 faces)
+[2026-11-29T12:36:39] collecting joints
+[2026-11-29T12:36:41] 104 joints, 5 rigid groups
+[2026-11-29T12:36:41] screenshots
+[2026-11-29T12:36:46] writing manifest
+[2026-11-29T12:36:52] done; 7 warnings

@@ -1,0 +1,200 @@
+# Mechanical topology of the N-Pulse arm (forearm, wrist, hand), mapped onto
+# the Fusion export.
+#
+# Fusion gives every part and every joint, but not which joint is actuated, which
+# parts move together, or where the kinematic loops are. That knowledge lives
+# here and is read by armsoft/sim/model_builder.py (see its docstring for the
+# part-reference syntax). Names with special characters use YAML escapes:
+# "\xb0" is the degree sign that starts some Fusion part names.
+#
+# Body frames are world-aligned in the exported (reference) pose; each body's
+# origin sits on its joint axis. Only parts visible in the Fusion design are used.
+# Convention: every actuator is 0 in the exported pose; for the hand, positive
+# = closing.
+#
+# Masses: Fusion assigned its default "Steel" to most printed parts, so its
+# masses are wrong. Until the real parts are weighed, inertia is computed by
+# MuJoCo from the mesh geometry with the densities below.
+# Actuator gains and unlimited-joint ranges are PLACEHOLDERS until motor data
+# and the real ranges are in.
+
+defaults:
+  density: 1240          # kg/m^3, PLA placeholder
+  part_density:          # substring of the part reference -> density
+    Tip_Silicon_part: 1100
+
+# Built in this order; a parent must come before its children.
+# kind: fixed      a rigid group of parts, attached to `parent` (or the world)
+#       mechanism  bodies with joints, loops and actuators
+#       fingers    the finger template, once per finger context
+assembly:
+
+  # ── Forearm (fixed to the world) ───────────────────────────────────────────
+  # Shell, battery casing and socket mould from "biomimetic forearm", plus the
+  # wrist housing, its two motors and their gears from "assemblage2". The
+  # scanned liner is not exported (too heavy to mesh; inside the socket).
+  - kind: fixed
+    name: forearm
+    parts:
+      - "biomimetic forearm:1"
+      - "assemblage2:1"
+
+  # ── Wrist: bevel-gear differential ─────────────────────────────────────────
+  # Two motors ("Moteur FE") drive two gears on the cross axle, which mesh
+  # with the big bevel gear. Together they give two motions:
+  #   flexion   the cross axle ("Axe hand 2") turns in the housing ("Coque 2")
+  #   rotation  the big gear, its shaft ("axe") and the hand attachment turn
+  #             about the forearm's long axis
+  # The two motors are modelled as two independent joint actuators; the gear
+  # differential that mixes them is not modelled (it does not change poses).
+  - kind: mechanism
+    name: wrist
+    parent: forearm
+    bodies:
+      - name: flex
+        parent: null
+        joint: {name: "Revolute 1", context: "assemblage2:1"}
+        range: [-1.0, 1.0]            # PLACEHOLDER (rad): not limited in Fusion
+        parts:
+          - "assemblage2:1+\xb0Axe hand 2:1"
+          - "assemblage2:1+entretoise:1"
+          - "assemblage2:1+bearing:1"
+          - "assemblage2:1+bearing:2"
+          - "assemblage2:1+\xb0double gear:1"
+          - "assemblage2:1+\xb0double gear:2"
+      - name: rotation
+        parent: flex
+        joint: {name: "Revolute 5", context: "assemblage2:1"}
+        range: [-1.57, 1.57]          # PLACEHOLDER (rad): not limited in Fusion
+        parts:
+          - "assemblage2:1+axe:1"
+          - "assemblage2:1+\xb0Big gear 2 bearing balls:1"
+          - "assemblage2:1+\xb0Accroche axe hand 2:2"
+          # quick connector between wrist and hand
+          - "Assemblage:1"
+          - "\xb0Pi\xe8ce male vf:1"
+    actuators:
+      - {body: flex, name: flex, kp: 20.0, kv: 0.5}
+      - {body: rotation, name: rotation, kp: 10.0, kv: 0.3}
+
+  # ── Palm (rides on the wrist) ──────────────────────────────────────────────
+  # Palm shell plus the drive motors and gears housed in it. Thumb parts are
+  # claimed by the thumb mechanism below and left out automatically.
+  - kind: fixed
+    name: palm
+    parent: wrist_rotation
+    parts:
+      - "Palm Assembly OLD MOTOR:1"
+      - "Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:1"
+      - "Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:2"
+      - "Faulhaber 1218X012SXR K4585 IEP3-4096 14GPT 203:1:3"
+      - "Moons DCU10025P12-S104&RS10-12&PG10C-0064:1"
+      - "Moons DCU10025P12-S104&RS10-12&PG10C-0064:2"
+      - "Moons DCU10025P12-S104&RS10-12&PG10C-0064:3"
+      - "Gear 0.5M 20T cooper 2mm:3"
+      - "Gear 0.5M 20T cooper 2mm:4"
+      - "Gear 0.8M 15T steel 3mm:4"
+      - "Gear 0.8M 15T steel 3mm:5"
+      - "Gear 0.8M 15T steel 3mm:6"
+    exclude:
+      # Visible in the design but floating ~10 cm off the hand (stale placement);
+      # it sits inside the palm on the real arm, so the camera never sees it.
+      - "Palm Assembly OLD MOTOR:1+control_board:1"
+
+  # ── Long fingers ───────────────────────────────────────────────────────────
+  # Each Fusion "animation" sub-assembly is one finger with the same mechanism.
+  # Which anatomical finger each one is still has to be confirmed.
+  - kind: fingers
+    template: finger_template
+    parent: palm
+    # Fingers c and d are assembled in the CAD with their tip linkage in the
+    # mirror configuration (pin R10 at (61.2, -10.3) mm instead of (65.2, 6.4)
+    # mm in the finger frame), so their tips bent the wrong way. Every finger
+    # is re-posed into finger a's configuration (see finger_template.align).
+    align_to: "animation:1"
+    fingers:
+      - {name: finger_a, context: "animation:1"}
+      - {name: finger_b, context: "animation (1):1"}
+      - {name: finger_c, context: "animation (2):1"}
+      - {name: finger_d, context: "animation (3):1"}
+
+  # ── Thumb ──────────────────────────────────────────────────────────────────
+  # Thumb base (Fusion rigid group 7) turns on the palm about "Revolute 5"
+  # (rotation towards the palm). On the base, one four-bar linkage:
+  #   crank   PhalangeConstruction, driven through the gear ("Pouce pilote", 0-65 deg)
+  #   rocker  PhalangeThumb, pivoting on the Secondary Axis Holder ("Pouce A")
+  #   coupler the tip, joining both ("Pouce D" on the crank, "Pouce C" on the rocker)
+  # The visible tip body "NewTip (1)" sits where the hidden OldThumbTip part is
+  # and moves with it.
+  - kind: mechanism
+    name: thumb
+    parent: palm
+    bodies:
+      - name: base
+        parent: null
+        joint: {name: "Revolute 5", context: "Palm Assembly OLD MOTOR:1"}
+        # Fusion's positive direction swings the thumb away from the palm;
+        # reversed so that positive = closing. Exported pose = thumb fully out,
+        # in the plane of the palm.
+        reverse: true
+        range: [0.0, 1.57]            # PLACEHOLDER: not limited in Fusion
+        parts:
+          - "Palm Assembly OLD MOTOR:1+Palm Thumb Alternate Design OLD MOTOR:1+Component5:1"
+          - "Palm Assembly OLD MOTOR:1+Palm Thumb Alternate Design OLD MOTOR:1+Component6:1"
+          - "Palm Assembly OLD MOTOR:1+Rotation Axis OLD MOTOR:1+Component3:1"
+          - "Secondary Axis Holder:1"
+          - "NewThumbAssembly:1+SupportThumb Motor v12:1"
+          - "NewThumbAssembly:1+Moons DCU10025P12-S104&RS10-12&PG10C-0064 v3:1"
+      - name: crank
+        parent: base
+        joint: "Pouce pilote 0-65 (PhalangeConstruction sur gear)"
+        parts:
+          - "NewThumbAssembly:1+PhalangeConstruction - Part 2 v5:1"
+          - "Gear 0.5M 20T cooper 2mm:6"
+      - name: phalanx
+        parent: base
+        joint: "Pouce A (holder-PhalangeThumb)"
+        parts: ["NewThumbAssembly:1+PhalangeThumb - Part 2 v14:1"]
+      - name: tip
+        parent: crank
+        joint: "Pouce D"
+        parts: ["NewThumbAssembly:1+OldThumbTip:1", "NewThumbAssembly:1!NewTip (1)"]
+    loops:
+      - {body1: phalanx, body2: tip, joint: "Pouce C"}
+    actuators:
+      - {body: crank, name: flex, kp: 0.5, kv: 0.01}
+      - {body: base, name: rotation, kp: 2.0, kv: 0.05}
+
+# One finger = two coupled four-bar linkages driven through the proximal
+# phalanx (gear on the "Revolute 1" axis).
+#   loop 1: socle - Phalange1 - Phalange3/4 - Phalange2 (rod) - socle
+#   loop 2: Phalange1 - Phalange3/4 - Tip - Phalange5 (rod) - Phalange1
+# Phalange3 and Phalange4 are the left/right side plates of the same link
+# (identical hinge axes), so they are one body here.
+# Direction (confirmed by the hardware owner, 2026-11-29): motor 0 -> 65 deg
+# closes the finger towards the palm. In the exported reference pose (motor 0)
+# the fingers are slightly over-extended, i.e. bent a little away from the palm.
+finger_template:
+  bodies:
+    - {name: base,     parent: null,     parts: [socle]}
+    - {name: proximal, parent: base,     joint: "Revolute 1",
+       parts: [Phalange1, "Gear 0.5M 20T cooper 2mm", "Gear 0.8M 15T steel 3mm"]}
+    - {name: middle,   parent: proximal, joint: "Revolute 5", parts: [Phalange3, Phalange4]}
+    - {name: distal,   parent: middle,   joint: "Revolute 11",
+       parts: [Tip_PLA_part, Tip_Silicon_part, "Tip_Fixation 1", "Tip_Fixation 2"]}
+    - {name: rod_base, parent: base,     joint: "Revolute 2", parts: [Phalange2]}
+    - {name: rod_tip,  parent: proximal, joint: "Revolute 9", parts: [Phalange5]}
+  loops:
+    - {body1: rod_base, body2: middle, joint: "Revolute 7"}
+    - {body1: rod_tip,  body2: distal, joint: "Revolute 10"}
+  actuators:
+    - {body: proximal, name: motor, kp: 0.5, kv: 0.01}
+  # Bodies to re-pose so that the pin lands where it is in the reference
+  # finger, measured in a finger frame (origin on the motor hinge, x towards
+  # the middle-link hinge). Rotating the tip about R11 and the rod about R9
+  # brings both ends of pin R10 to the reference position.
+  align:
+    frame: {origin: "Revolute 1", x_toward: "Revolute 5"}
+    bodies:
+      - {body: distal,  pin: "Revolute 10"}
+      - {body: rod_tip, pin: "Revolute 10"}

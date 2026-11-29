@@ -1,0 +1,10 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "script",
+  "author": "N-Pulse ARM-SOFT",
+  "description": {
+    "": "Export the active design (meshes, joints, mass properties) for the MuJoCo digital twin"
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

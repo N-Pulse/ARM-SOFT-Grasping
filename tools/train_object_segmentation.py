@@ -19,6 +19,9 @@ def main() -> int:
     parser.add_argument("--device", default="cpu")
     parser.add_argument("--project", type=Path, default=Path("runs/object_segmentation"))
     parser.add_argument("--name", default="yolo_seg_v1")
+    parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--workers", type=int, default=4)
+    parser.add_argument("--patience", type=int, default=20)
     args = parser.parse_args()
 
     if not args.data.exists():
@@ -29,7 +32,8 @@ def main() -> int:
     result = model.train(
         data=str(args.data), epochs=args.epochs, imgsz=args.imgsz,
         batch=args.batch, device=args.device, project=str(args.project),
-        name=args.name,
+        name=args.name, seed=args.seed, workers=args.workers,
+        patience=args.patience, deterministic=True, plots=True,
     )
     run_dir = Path(result.save_dir)
     metadata = {
@@ -40,6 +44,9 @@ def main() -> int:
         "imgsz": args.imgsz,
         "batch": args.batch,
         "device": args.device,
+        "seed": args.seed,
+        "workers": args.workers,
+        "patience": args.patience,
         "best_weights": str(run_dir / "weights" / "best.pt"),
     }
     (run_dir / "armsoft_training.json").write_text(

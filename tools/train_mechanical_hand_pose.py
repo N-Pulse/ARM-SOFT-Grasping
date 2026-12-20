@@ -16,6 +16,8 @@ def main() -> int:
     parser.add_argument("--epochs", type=int, default=150)
     parser.add_argument("--imgsz", type=int, default=640)
     parser.add_argument("--batch", type=int, default=8)
+    parser.add_argument("--fraction", type=float, default=1.0,
+                        help="fraction of the training split to use")
     parser.add_argument("--device", default="cpu")
     parser.add_argument("--project", type=Path, default=Path("runs/mechanical_hand_pose"))
     parser.add_argument("--name", default="mechanical_hand_pose_v1")
@@ -25,9 +27,12 @@ def main() -> int:
 
     from ultralytics import YOLO
     model = YOLO(args.model)
+    if not 0.0 < args.fraction <= 1.0:
+        raise SystemExit("--fraction must be in the range (0, 1]")
+
     result = model.train(
         data=str(args.data), epochs=args.epochs, imgsz=args.imgsz,
-        batch=args.batch, device=args.device, project=str(args.project),
+        batch=args.batch, fraction=args.fraction, device=args.device, project=str(args.project),
         name=args.name,
     )
     run_dir = Path(result.save_dir)
@@ -35,7 +40,7 @@ def main() -> int:
         "created_utc": datetime.now(timezone.utc).isoformat(),
         "dataset": str(args.data.resolve()), "base_model": args.model,
         "epochs": args.epochs, "imgsz": args.imgsz, "batch": args.batch,
-        "device": args.device,
+        "fraction": args.fraction, "device": args.device,
         "best_weights": str(run_dir / "weights" / "best.pt"),
     }
     (run_dir / "armsoft_training.json").write_text(

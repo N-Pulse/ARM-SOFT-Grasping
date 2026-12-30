@@ -68,3 +68,18 @@
 .labmore summary{cursor:pointer;font-weight:bold}
 .labmore a{margin-right:14px;color:#007c6c}
 @media(max-width:760px){.pair{grid-template-columns:1fr}.pair canvas{max-height:240px;object-fit:contain}.labnav button{flex:1;padding:9px 4px}}
+#bench>.row{flex-wrap:wrap}
+#bench .legend{margin:0}
+#bench .foot{font-size:12px;margin-top:16px}
+#bench a{color:#007565}
+.cluster{display:grid;grid-template-columns:110px 1fr;align-items:center;padding:10px 0;border-top:1px solid #edf1f5}
+.strip{display:flex;align-items:center;gap:8px;font-size:12px;line-height:20px;font-weight:bold;white-space:nowrap}
+.strip i{background:var(--tone);height:10px;border-radius:0 6px 6px 0;flex-shrink:1}
+.strip:hover i{height:14px}
+#trend{display:block;width:100%;max-width:960px;margin:auto;cursor:crosshair;fill:#5e7189;font:12px Arial}
+#values{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+#values div{background:#eef8f5;padding:14px;border-radius:10px;color:#496367;font-size:13px}
+#values b{display:block;font-size:23px;margin-top:6px;color:#077662}
+.run{padding:14px 0}
+#plot .labcontrols{flex-wrap:wrap}
+@media(max-width:760px){.cluster{grid-template-columns:1fr;gap:6px}#values{grid-template-columns:1fr 1fr}.strip{margin-right:25px}}

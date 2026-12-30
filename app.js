@@ -1,0 +1,29 @@
+const pages=['Overview','System architecture','Semester 1','Semester 2','Research','Performance']
+const paths=['M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z','M8 2h8v6H8zM12 8v5M5 16v-3h14v3M2 16h6v6H2zM16 16h6v6h-6z','M4 5h16v16H4zM4 10h16M8 3v4M16 3v4M8 15l3 3 5-5','M5 22V3l14 2-3 4 3 5-14-2','M9 2h6M10 2v8L3 21h18l-7-11V2M7 15h10','M3 3v18h18M7 17v-6M12 17V6M17 17V9','M3 9V3h6M15 3h6v6M3 15v6h6M21 15v6h-6M8 8h8v8H8z','M12 2l10 6v9l-10 5-10-5V8zM2 8l10 6 10-6M12 14v8','M6 2v20M18 2v20M2 7h8M14 17h8','M3 3h18v13H3zM12 16v5M7 21h10']
+const icon=i=>'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"><path d="'+paths[i]+'"/></svg>'
+const $=s=>document.querySelector(s)
+const stages=[
+['D405 camera','Pair RGB and depth frames by timestamp. Confirm depth units and align depth to colour before using a detection box.','Capture tested'],
+['YOLO26','Detect objects and return a class, confidence and bounding box. The current UNO Q deployment uses ONNX Runtime on the CPU.','On board'],
+['Tracking','Assign a persistent ID to each object. Test two identical bottles, camera motion and brief occlusion.','Proposed'],
+['3D localisation','Deproject valid depth samples within the target region. Estimate the object centre separately from the visible surface.','PC only'],
+['Hand pose','Estimate prosthetic hand keypoints in parallel with object detection. Bring both positions into the same frame before estimating separation.','Prototype'],
+['Firmware','Send timestamp, sequence ID, target class, confidence, coordinate frame, XYZ in mm and validity. Reject stale or missing observations.','Proposed']]
+const research=[
+['Accelerate YOLO26','Compare ONNX CPU, NCNN CPU and NCNN Vulkan on identical D405 recordings. Verify Adreno 702 execution and check for CPU fallback. Keep GPU inference only if it reduces sustained p95 latency while preserving recall.',['NCNN Vulkan','https://github.com/Tencent/ncnn/wiki/FAQ-ncnn-vulkan'],['YOLO export','https://docs.ultralytics.com/integrations/ncnn/']],
+['Reduce point cloud cost','Sample depth inside detected regions. Compare sparse and dense sampling against measured centres. Report error in mm, invalid frames and processing time per object.',['RealSense projection','https://github.com/realsenseai/librealsense/wiki/Projection-in-RealSense-SDK-2.0']],
+['Track the selected object','Start with ByteTrack. Compare BoT-SORT when the wearer turns. Count wrong-target switches and time to recover after occlusion, alongside added latency.',['ByteTrack paper','https://arxiv.org/abs/2110.06864'],['BoT-SORT paper','https://arxiv.org/abs/2206.14651']]]
+let page=0,present=false
+const slugs=['overview','architecture','semester-1','semester-2','research','performance']
+function go(i){location.hash=slugs[(i+6)%6]}
+function badge(s,c=''){return '<span class="badge '+c+'">'+s+'</span>'}
+const hero=()=>'<div class="hero"><canvas aria-label="Illustrated point clouds of a bottle, can and ball"></canvas><div class="copy"><small>RGB-D &nbsp; / &nbsp; Simulation</small><h2>Object localisation</h2><p>Explore how the D405 turns depth samples into 3D positions for the prosthetic hand.</p><button onclick="'+(page?'rotateScene()':'go(1)')+'">'+(page?'Rotate view ↻':'Explore pipeline &nbsp; →')+'</button></div></div>'
+function overview(){return hero()+'<div class="grid"><section><div class="row"><h2>System status</h2><button class="link" onclick="go(5)">Performance ↗</button></div>'+[['Object detection','UNO Q · CPU','',6],['3D localisation','PC only','blue',7],['Hand pose','Prototype','gold',1],['Chest mount','Wear trial complete','',8]].map(([n,s,c,i])=>'<div class="line"><span class="icon">'+icon(i)+'</span><b>'+n+'</b>'+badge(s,c)+'</div>').join('')+'</section><section><div class="row"><h2>Research priorities</h2><button class="link" onclick="go(4)">View all →</button></div>'+research.map(([n],i)=>'<div class="line"><span class="icon">0'+(i+1)+'</span><b>'+n+'</b><button class="link" aria-label="'+n+'" onclick="topic='+i+';go(4)">↗</button></div>').join('')+'</section></div>'}
+function render(){
+cancelAnimationFrame(loopId);
+page=Math.max(0,slugs.indexOf(location.hash.slice(1)))
+$('nav').innerHTML=pages.map((n,i)=>({0:'<small>Workspace</small>',2:'<small>2026 – 2027</small>',4:'<small>Engineering</small>'}[i]||'')+'<button onclick="go('+i+')" class="'+(page===i?'active':'')+'">'+icon(i)+n+'</button>').join('')
+$('header').innerHTML='<div><span>Computer Vision &nbsp; / &nbsp; </span>'+pages[page]+'</div><div class="row">'+(present?'<button onclick="go(page-1)">←</button>'+(page+1)+' / 6<button onclick="go(page+1)">→</button>':'')+'<button onclick="present=!present;document.body.classList.toggle(\'present\');render()">'+icon(9)+(present?'Exit':'Present')+'</button></div>'
+$('article').innerHTML='<div class="row"><h1>'+(page?pages[page]:'Project overview')+'</h1>'+(page?'':'<div class="switch"><button class="active" onclick="render()">Overview</button><button onclick="go(2)">S1</button><button onclick="go(3)">S2</button></div>')+'</div><p>'+['Vision for the N-Pulse arm prosthesis · 2026–2027','Select a node to highlight its inputs and outputs.','Select a milestone to see what worked and what remains open.','Proposed 14-week plan · Select a bar to see the deliverable.','Concept animations · Proposed results require hardware tests.','Detection quality and inference speed · 416 px input where documented.'][page]+'</p>'+[overview,architecture,semesterReview,gantt,lab,performancePage][page]()
+if(page===5)benchmark();if(page===4)showTopic(topic);if(page===1)selectNode(0);if(page===3)selectTask(0);draw();scrollTo(0,0)}
+onhashchange=render;onkeydown=e=>{if(present){if(e.key==='Escape'){present=false;document.body.classList.remove('present');render()}if(e.key==='ArrowRight')go(page+1);if(e.key==='ArrowLeft')go(page-1)}}

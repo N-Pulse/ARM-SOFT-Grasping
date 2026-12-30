@@ -64,3 +64,41 @@ function selectTask(i){
   const [name,a,b,,goal]=tasks[i]
   $('#info').innerHTML=`<b>Weeks ${a}–${b} · ${name}</b><p>${goal}</p>`
 }
+
+const milestones = [
+  ['October', 'First detector', '0.52', 'mAP50 · Open Images test',
+    ['Trained a four-class YOLO26n detector for balls, cans, boxes and bottles.', 'Added box-based detection to Dataset Studio.'],
+    ['Check transfer to real D405 images.', 'Expand coverage beyond the first four classes.']],
+  ['Early Nov', 'Unified pipeline', 'RGB-D', 'Live detection on PC',
+    ['Merged the CV features into main and hosted the dataset on Hugging Face.', 'Displayed object class and depth at the centre of each detection.'],
+    ['Measure failures across angles and backgrounds.', 'Estimate the geometric centre in 3D from more than a single depth region.']],
+  ['Late Nov', 'On-board inference', '768 ms', 'YOLO26s · live CPU sample',
+    ['Ran live detection on the UNO Q CPU.', 'Captured simultaneous colour and depth streams from the D405.'],
+    ['Verify GPU execution and compare accuracy and latency on identical inputs.', 'Validate RGB and depth alignment on the board.']],
+  ['Early Dec', '3D localisation', '75 ms', 'Reported PC pipeline time',
+    ['Combined detection and point clouds on the PC.', 'Tested sparse depth processing to reduce computation.'],
+    ['Port point clouds to the UNO Q.', 'Measure centre error and jitter on objects with uneven depth coverage.']],
+  ['Mid Dec', 'Hand & mount', '≈70%', 'Initial palm-side recognition',
+    ['Recorded the assembled prosthesis and tested hand pose on real images.', 'Completed an initial chest-mount wear trial.'],
+    ['Repeat back-of-hand tests after covering exposed wiring and the control board.', 'Document camera stability, cable strain and comfort during reaching.']]
+]
+let milestone = 0
+function semesterReview() {
+  return `<section class="chart history">
+    <div class="row"><h2>Development timeline</h2>${badge('Autumn 2026','blue')}</div>
+    <div class="rail">${milestones.map(([date,title],i)=>`<button onclick="chooseMilestone(${i})" aria-pressed="${i===milestone}"><span>${date}</span><strong>0${i+1}</strong>${title}</button>`).join('')}</div>
+    <div id="milestone" aria-live="polite">${milestoneDetails()}</div>
+    <div class="row"><span>Approximate dates · Open items at each stage</span><button class="link" onclick="go(3)">Semester 2 plan →</button></div>
+  </section>`
+}
+function milestoneDetails(){
+  const [,title,value,context,done,open]=milestones[milestone]
+  const column=(heading,items)=>`<div><h3>${heading}</h3><ul>${items.map(t=>'<li>'+t+'</li>').join('')}</ul></div>`
+  return `<div class="snapshot"><div><small>Milestone 0${milestone+1} / 05</small><h2>${title}</h2></div><div><strong>${value}</strong><div>${context}</div></div></div>
+  <div class="outcomes">${column('Completed',done)}${column('Still open',open)}</div>`
+}
+function chooseMilestone(i){
+  milestone=i
+  document.querySelectorAll('.rail button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+  $('#milestone').innerHTML=milestoneDetails()
+}

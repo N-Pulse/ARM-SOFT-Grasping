@@ -52,3 +52,19 @@
 .snapshot h2,.snapshot strong{font-size:18px}
 .snapshot>div:last-child{text-align:left}
 }
+.labnav{display:flex;gap:6px;margin:20px 0 14px;flex-wrap:wrap}
+.labnav button{background:#e4eaf1;color:#40526a;font-size:13px}
+.labnav [aria-pressed=true]{background:#103347;color:#71f1cf}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.pair figure{margin:0;background:#102437;border-radius:14px;color:white;overflow:hidden;min-width:0}
+.pair figcaption{padding:20px 5% 0;font-size:18px;font-weight:bold}
+.pair small{margin:0 0 8px;color:#ffbe7c}
+.pair figure+figure small{color:#59e3bf}
+.pair canvas{width:100%;display:block}
+.labcontrols{margin:12px 0;display:flex;align-items:center;gap:12px}
+.labcontrols button{background:white;border:1px solid #d5dfea;font-size:13px;min-width:76px}
+.labcontrols input{flex:1;min-width:60px;accent-color:#078770}
+.labmore{line-height:1.65;background:white;border-radius:12px;padding:15px 20px}
+.labmore summary{cursor:pointer;font-weight:bold}
+.labmore a{margin-right:14px;color:#007c6c}
+@media(max-width:760px){.pair{grid-template-columns:1fr}.pair canvas{max-height:240px;object-fit:contain}.labnav button{flex:1;padding:9px 4px}}

@@ -1,0 +1,26 @@
+.chart{margin-top:22px;min-width:0}
+.scroll{overflow:auto}
+.diagram{min-width:810px;position:relative;background:radial-gradient(#dce6ef 1px,transparent 1px) 0 0/18px 18px,#f7fafc;border-radius:12px}
+.diagram>svg{width:100%;display:block}
+.diagram g{stroke:#95a8be}
+.diagram g.lit{stroke:#13b493}
+.diagram text{stroke:none;fill:#526780;font:bold 13px Arial}
+.diagram button{position:absolute;width:16.632%;height:21%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;padding:0;background:white;border:1px solid #cfdae6;box-shadow:0 3px 7px #1526380a;font-size:13px}
+.diagram button svg{color:#0e9984}
+.diagram em{font:11px Arial;color:#63758a}
+.diagram button.near,.diagram button:hover{border-color:#18b595;background:#eefbf7}
+.diagram button[aria-pressed=true]{background:#103149;color:white}
+.diagram button[aria-pressed=true] :is(em,svg){color:#76e8ce}
+#info{background:#eff8f6;border-left:4px solid #15ac92;border-radius:6px;margin-top:16px;padding:14px 18px;line-height:1.4}
+#info p{margin:4px 0 0;color:#40556a}
+.timeline{min-width:785px}
+.lane{display:grid;grid-template-columns:182px repeat(14,1fr);align-items:center;font-size:13px;border-bottom:1px solid #e6edf2;min-height:44px;position:relative}
+.lane:before{content:'';position:absolute;inset:0 0 0 182px;background:linear-gradient(90deg,#edf1f6 1px,transparent 1px) 0 0/calc(100% / 14) 100%;pointer-events:none}
+.lane b{background:white;position:sticky;left:0;padding:12px 0;z-index:1}
+.lane span{text-align:center;font-size:11px;font-weight:bold}
+.lane button{margin:0 4px;background:var(--tone);color:white;font-size:12px;padding:6px 0;border-radius:6px}
+.lane button[aria-pressed=true],.lane button:hover{outline:2px solid var(--tone);outline-offset:2px}
+.c0{--tone:#098573}.c1{--tone:#436ec4}.c2{--tone:#7e59bf}
+.legend{display:flex;gap:16px;flex-wrap:wrap;margin:18px 0 6px;font-size:12px}
+.legend span:before{content:'';display:inline-block;width:10px;height:10px;background:var(--tone);border-radius:3px;margin-right:6px}
+@media(max-width:760px){.chart{padding:12px}.chart h2{font-size:15px}.diagram{min-width:780px}.legend{gap:7px}}
